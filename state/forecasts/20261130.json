@@ -1,0 +1,199 @@
+{
+ "issued_by_run": "20261130",
+ "provenance": {
+  "run_date": "20261130",
+  "generator": "nbe.run",
+  "prior_events": 4371
+ },
+ "forecasts": [
+  {
+   "article": "2026_Spanish_general_election",
+   "method": "prior",
+   "forecast": 160019,
+   "guarded": true,
+   "naive": 320967,
+   "lo": 115236.92693384668,
+   "hi": 222153.39620141344
+  },
+  {
+   "article": "Ramayana:_Part_1",
+   "method": "formula",
+   "forecast": 226275,
+   "guarded": true,
+   "naive": 235094,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Mike_Love",
+   "method": "prior",
+   "forecast": 56233,
+   "guarded": true,
+   "naive": 169706,
+   "lo": 45573.304674241714,
+   "hi": 71191.16061651194
+  },
+  {
+   "article": "Star_Wars:_Starfighter",
+   "method": "prior",
+   "forecast": 57539,
+   "guarded": true,
+   "naive": 118726,
+   "lo": 32049.62456233788,
+   "hi": 129918.56727672945
+  },
+  {
+   "article": "Vox_(political_party)",
+   "method": "prior",
+   "forecast": 56341,
+   "guarded": true,
+   "naive": 113008,
+   "lo": 40573.31326566328,
+   "hi": 78217.10954063604
+  },
+  {
+   "article": "Alberto_Núñez_Feijóo",
+   "method": "prior",
+   "forecast": 54371,
+   "guarded": true,
+   "naive": 109057,
+   "lo": 39154.78395169759,
+   "hi": 75482.4730565371
+  },
+  {
+   "article": "Elizabeth_Holmes",
+   "method": "formula",
+   "forecast": 88337,
+   "guarded": false,
+   "naive": 103679,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "People's_Party_(Spain)",
+   "method": "prior",
+   "forecast": 48708,
+   "guarded": true,
+   "naive": 97698,
+   "lo": 35076.557052852644,
+   "hi": 67620.4796819788
+  },
+  {
+   "article": "Grand_Theft_Auto_VI",
+   "method": "formula",
+   "forecast": 84210,
+   "guarded": true,
+   "naive": 93575,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Hunger_Games:_Sunrise_on_the_Reaping",
+   "method": "formula",
+   "forecast": 99536,
+   "guarded": true,
+   "naive": 93521,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Beach_Boys",
+   "method": "prior",
+   "forecast": 38284,
+   "guarded": true,
+   "naive": 92406,
+   "lo": 25845.814160103804,
+   "hi": 54194.16375931972
+  },
+  {
+   "article": "Pedro_Sánchez",
+   "method": "prior",
+   "forecast": 45289,
+   "guarded": true,
+   "naive": 90840,
+   "lo": 32614.326216310816,
+   "hi": 62873.79858657244
+  },
+  {
+   "article": "Fernando_Mendoza",
+   "method": "prior",
+   "forecast": 40952,
+   "guarded": true,
+   "naive": 84500,
+   "lo": 22810.44822126199,
+   "hi": 92466.0052127052
+  },
+  {
+   "article": "Deshaun_Watson",
+   "method": "prior",
+   "forecast": 40229,
+   "guarded": true,
+   "naive": 77518,
+   "lo": 20423.56639847177,
+   "hi": 91199.74964875131
+  },
+  {
+   "article": "2023_Spanish_general_election",
+   "method": "prior",
+   "forecast": 35178,
+   "guarded": true,
+   "naive": 70560,
+   "lo": 25333.18865943297,
+   "hi": 48837.24381625442
+  },
+  {
+   "article": "The_Hunting_Wives",
+   "method": "formula",
+   "forecast": 73249,
+   "guarded": true,
+   "naive": 69932,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Grover_Cleveland",
+   "method": "prior",
+   "forecast": 31929,
+   "guarded": true,
+   "naive": 65882,
+   "lo": 17784.591120866065,
+   "hi": 72092.844442881
+  },
+  {
+   "article": "The_Body_(TV_series)",
+   "method": "formula",
+   "forecast": 49949,
+   "guarded": true,
+   "naive": 61544,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Jamar_Cain",
+   "method": "prior",
+   "forecast": 24184,
+   "guarded": true,
+   "naive": 61524,
+   "lo": 6974.554575465814,
+   "hi": 42811.60589958254
+  },
+  {
+   "article": "The_Sound_of_Music_(film)",
+   "method": "prior",
+   "forecast": 29134,
+   "guarded": true,
+   "naive": 60115,
+   "lo": 16227.811773031533,
+   "hi": 65782.17637114525
+  },
+  {
+   "article": "Julie_Andrews",
+   "method": "prior",
+   "forecast": 29029,
+   "guarded": true,
+   "naive": 59898,
+   "lo": 16169.233462214801,
+   "hi": 65544.71929267002
+  }
+ ]
+}

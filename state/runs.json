@@ -1,33 +1,5 @@
 [
  {
-  "date": "20261012",
-  "timings": {
-   "fetch": 166.45,
-   "verify": 0.08,
-   "prior": 0.34,
-   "tnn+ppf": 9.52,
-   "score": 0.08,
-   "holant+nrf": 19.59,
-   "nrf-counters": 0.15,
-   "petra": 7.63,
-   "lfc-claims": 0.02,
-   "total": 203.86,
-   "story": 0.0
-  },
-  "warnings": [
-   {
-    "stage": "tnn",
-    "error": "Drishyam:_The_Conclusion: only 28 days of history"
-   }
-  ],
-  "stories": 24,
-  "fetch": {
-   "requests": 773,
-   "cache_hits": 516,
-   "errors": 0
-  }
- },
- {
   "date": "20261013",
   "timings": {
    "fetch": 108.95,
@@ -799,6 +771,34 @@
   "fetch": {
    "requests": 465,
    "cache_hits": 1117,
+   "errors": 0
+  }
+ },
+ {
+  "date": "20261130",
+  "timings": {
+   "fetch": 85.09,
+   "verify": 0.11,
+   "prior": 1.67,
+   "tnn+ppf": 8.8,
+   "score": 0.0,
+   "holant+nrf": 17.87,
+   "nrf-counters": 0.12,
+   "petra": 10.94,
+   "lfc-claims": 0.03,
+   "total": 124.62,
+   "story": 0.0
+  },
+  "warnings": [
+   {
+    "stage": "tnn",
+    "error": "2011_Jupiter_incident: only 2 days of history"
+   }
+  ],
+  "stories": 24,
+  "fetch": {
+   "requests": 509,
+   "cache_hits": 1009,
    "errors": 0
   }
  }
