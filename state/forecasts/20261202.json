@@ -1,0 +1,226 @@
+{
+ "issued_by_run": "20261202",
+ "provenance": {
+  "run_date": "20261202",
+  "generator": "nbe.run",
+  "prior_events": 4387
+ },
+ "forecasts": [
+  {
+   "article": "Warren_Buffett",
+   "method": "prior",
+   "forecast": 788170,
+   "guarded": true,
+   "naive": 1903088,
+   "lo": 532332.4742741628,
+   "hi": 1114882.2153605628
+  },
+  {
+   "article": "Michael_Caine",
+   "method": "prior",
+   "forecast": 511279,
+   "guarded": true,
+   "naive": 1542466,
+   "lo": 414572.38104202575,
+   "hi": 646749.4376848493
+  },
+  {
+   "article": "Shakira_Caine",
+   "method": "prior",
+   "forecast": 187312,
+   "guarded": true,
+   "naive": 565097,
+   "lo": 151882.51073910584,
+   "hi": 236942.7702052397
+  },
+  {
+   "article": "Michael_Caine_filmography",
+   "method": "prior",
+   "forecast": 99943,
+   "guarded": true,
+   "naive": 301516,
+   "lo": 81039.19700159837,
+   "hi": 126424.37723294063
+  },
+  {
+   "article": "Susan_Buffett",
+   "method": "prior",
+   "forecast": 101221,
+   "guarded": true,
+   "naive": 244405,
+   "lo": 68365.05635839055,
+   "hi": 143179.28957841065
+  },
+  {
+   "article": "Patricia_Haines",
+   "method": "prior",
+   "forecast": 75886,
+   "guarded": true,
+   "naive": 228938,
+   "lo": 61532.229411215085,
+   "hi": 95992.730319303
+  },
+  {
+   "article": "Howard_Graham_Buffett",
+   "method": "prior",
+   "forecast": 99033,
+   "guarded": true,
+   "naive": 198497,
+   "lo": 71382.26262755271,
+   "hi": 137457.27758107262
+  },
+  {
+   "article": "Berkshire_Hathaway",
+   "method": "prior",
+   "forecast": 92228,
+   "guarded": true,
+   "naive": 184857,
+   "lo": 66477.13024651007,
+   "hi": 128011.70779308677
+  },
+  {
+   "article": "Susan_Alice_Buffett",
+   "method": "prior",
+   "forecast": 67220,
+   "guarded": true,
+   "naive": 162308,
+   "lo": 45400.853368047516,
+   "hi": 95084.56919004388
+  },
+  {
+   "article": "Peter_Buffett",
+   "method": "prior",
+   "forecast": 58762,
+   "guarded": true,
+   "naive": 141885,
+   "lo": 39688.124307646096,
+   "hi": 83120.20417680814
+  },
+  {
+   "article": "Ramayana:_Part_1",
+   "method": "formula",
+   "forecast": 175232,
+   "guarded": false,
+   "naive": 124868,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Chi_McBride",
+   "method": "prior",
+   "forecast": 52639,
+   "guarded": true,
+   "naive": 100372,
+   "lo": 26449.188462615515,
+   "hi": 118564.9245822485
+  },
+  {
+   "article": "Howard_Warren_Buffett",
+   "method": "prior",
+   "forecast": 46636,
+   "guarded": true,
+   "naive": 93476,
+   "lo": 33615.260590200945,
+   "hi": 64731.2376467571
+  },
+  {
+   "article": "Charlie_Munger",
+   "method": "prior",
+   "forecast": 45590,
+   "guarded": true,
+   "naive": 91378,
+   "lo": 32860.79081487635,
+   "hi": 63278.392674968665
+  },
+  {
+   "article": "Stanley_Caine",
+   "method": "prior",
+   "forecast": 29264,
+   "guarded": true,
+   "naive": 88285,
+   "lo": 23728.576617115217,
+   "hi": 37017.52525242496
+  },
+  {
+   "article": "Howard_Buffett",
+   "method": "prior",
+   "forecast": 43106,
+   "guarded": true,
+   "naive": 86400,
+   "lo": 31070.63326408235,
+   "hi": 59831.17519662602
+  },
+  {
+   "article": "John_Wayne",
+   "method": "formula",
+   "forecast": 149155,
+   "guarded": true,
+   "naive": 83731,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Haloti_Ngata",
+   "method": "prior",
+   "forecast": 27575,
+   "guarded": true,
+   "naive": 83190,
+   "lo": 22359.18093422229,
+   "hi": 34881.21340827131
+  },
+  {
+   "article": "Huw_Edwards",
+   "method": "formula",
+   "forecast": 86524,
+   "guarded": true,
+   "naive": 79222,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Elizabeth_Holmes",
+   "method": "formula",
+   "forecast": 87426,
+   "guarded": true,
+   "naive": 76647,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "You_Can_See_Everything",
+   "method": "formula",
+   "forecast": 72686,
+   "guarded": true,
+   "naive": 73087,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Great_Escaper",
+   "method": "prior",
+   "forecast": 23953,
+   "guarded": true,
+   "naive": 72264,
+   "lo": 19422.573037993025,
+   "hi": 30299.98804826683
+  },
+  {
+   "article": "Jose_Chameleone",
+   "method": "prior",
+   "forecast": 23247,
+   "guarded": true,
+   "naive": 70132,
+   "lo": 18849.550153610744,
+   "hi": 29406.049510144047
+  },
+  {
+   "article": "Grand_Theft_Auto_VI",
+   "method": "formula",
+   "forecast": 75073,
+   "guarded": true,
+   "naive": 67849,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}

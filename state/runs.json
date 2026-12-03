@@ -1,33 +1,5 @@
 [
  {
-  "date": "20261013",
-  "timings": {
-   "fetch": 108.95,
-   "verify": 0.07,
-   "prior": 0.4,
-   "tnn+ppf": 7.09,
-   "score": 0.13,
-   "holant+nrf": 10.94,
-   "nrf-counters": 0.13,
-   "petra": 7.59,
-   "lfc-claims": 0.02,
-   "total": 135.33,
-   "story": 0.0
-  },
-  "warnings": [
-   {
-    "stage": "tnn",
-    "error": "Katie_Zacharia: only 5 days of history"
-   }
-  ],
-  "stories": 24,
-  "fetch": {
-   "requests": 474,
-   "cache_hits": 994,
-   "errors": 0
-  }
- },
- {
   "date": "20261014",
   "timings": {
    "fetch": 91.4,
@@ -799,6 +771,29 @@
   "fetch": {
    "requests": 509,
    "cache_hits": 1009,
+   "errors": 0
+  }
+ },
+ {
+  "date": "20261202",
+  "timings": {
+   "fetch": 84.42,
+   "verify": 0.08,
+   "prior": 1.17,
+   "tnn+ppf": 3.61,
+   "score": 0.0,
+   "holant+nrf": 14.8,
+   "nrf-counters": 0.13,
+   "petra": 5.96,
+   "lfc-claims": 0.02,
+   "total": 110.2,
+   "story": 0.0
+  },
+  "warnings": [],
+  "stories": 24,
+  "fetch": {
+   "requests": 492,
+   "cache_hits": 936,
    "errors": 0
   }
  }
