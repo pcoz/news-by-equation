@@ -1,0 +1,217 @@
+{
+ "issued_by_run": "20261203",
+ "provenance": {
+  "run_date": "20261203",
+  "generator": "nbe.run",
+  "prior_events": 4397
+ },
+ "forecasts": [
+  {
+   "article": "Warren_Buffett",
+   "method": "formula",
+   "forecast": 1185658,
+   "guarded": false,
+   "naive": 468121,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Michael_Caine",
+   "method": "formula",
+   "forecast": 1361242,
+   "guarded": false,
+   "naive": 392694,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Prairie_madness",
+   "method": "prior",
+   "forecast": 138567,
+   "guarded": true,
+   "naive": 352365,
+   "lo": 41056.15541305407,
+   "hi": 246593.0047251724
+  },
+  {
+   "article": "Chi_McBride",
+   "method": "prior",
+   "forecast": 145568,
+   "guarded": true,
+   "naive": 351483,
+   "lo": 98316.95384307271,
+   "hi": 205908.57895251122
+  },
+  {
+   "article": "Shakira_Caine",
+   "method": "formula",
+   "forecast": 367848,
+   "guarded": false,
+   "naive": 170634,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Jensen_Huang",
+   "method": "formula",
+   "forecast": 80507,
+   "guarded": false,
+   "naive": 170058,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ramayana:_Part_1",
+   "method": "formula",
+   "forecast": 153135,
+   "guarded": false,
+   "naive": 116215,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Nidal_Hasan",
+   "method": "formula",
+   "forecast": 1106,
+   "guarded": false,
+   "naive": 94171,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "David_Jason",
+   "method": "prior",
+   "forecast": 40294,
+   "guarded": true,
+   "naive": 82683,
+   "lo": 22310.724913342547,
+   "hi": 90426.0771965172
+  },
+  {
+   "article": "Claire_Sweeney",
+   "method": "prior",
+   "forecast": 53357,
+   "guarded": true,
+   "naive": 78023,
+   "lo": 34919.991258195754,
+   "hi": 93154.3102424717
+  },
+  {
+   "article": "Michael_Caine_filmography",
+   "method": "formula",
+   "forecast": 293582,
+   "guarded": false,
+   "naive": 77780,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Susan_Buffett",
+   "method": "formula",
+   "forecast": 159410,
+   "guarded": false,
+   "naive": 74425,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ricky_Hatton",
+   "method": "prior",
+   "forecast": 33549,
+   "guarded": true,
+   "naive": 68842,
+   "lo": 18575.9457746372,
+   "hi": 75288.89864134874
+  },
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 59502,
+   "guarded": true,
+   "naive": 66955,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Elizabeth_Holmes",
+   "method": "formula",
+   "forecast": 86439,
+   "guarded": true,
+   "naive": 66819,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "You_Can_See_Everything",
+   "method": "formula",
+   "forecast": 72312,
+   "guarded": true,
+   "naive": 62906,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Sam_Lloyd",
+   "method": "prior",
+   "forecast": 32830,
+   "guarded": true,
+   "naive": 62601,
+   "lo": 16496.09101092131,
+   "hi": 73947.74283438944
+  },
+  {
+   "article": "Lisa_Bonet",
+   "method": "prior",
+   "forecast": 30272,
+   "guarded": true,
+   "naive": 62118,
+   "lo": 16761.57868203878,
+   "hi": 67935.2111473127
+  },
+  {
+   "article": "Grand_Theft_Auto_VI",
+   "method": "formula",
+   "forecast": 70792,
+   "guarded": true,
+   "naive": 61793,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Patricia_Haines",
+   "method": "formula",
+   "forecast": 168988,
+   "guarded": false,
+   "naive": 60536,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "John_Kennedy_(Louisiana_politician)",
+   "method": "prior",
+   "forecast": 29277,
+   "guarded": true,
+   "naive": 60075,
+   "lo": 16210.30682448694,
+   "hi": 65700.8887870635
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 57234,
+   "guarded": true,
+   "naive": 55317,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Mariella_Frostrup",
+   "method": "formula",
+   "forecast": 29451,
+   "guarded": false,
+   "naive": 54386,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}

@@ -1,33 +1,5 @@
 [
  {
-  "date": "20261014",
-  "timings": {
-   "fetch": 91.4,
-   "verify": 0.13,
-   "prior": 0.5,
-   "tnn+ppf": 14.23,
-   "score": 0.37,
-   "holant+nrf": 7.35,
-   "nrf-counters": 0.22,
-   "petra": 10.42,
-   "lfc-claims": 0.03,
-   "total": 124.65,
-   "story": 0.0
-  },
-  "warnings": [
-   {
-    "stage": "tnn",
-    "error": "Katie_Zacharia: only 6 days of history"
-   }
-  ],
-  "stories": 24,
-  "fetch": {
-   "requests": 453,
-   "cache_hits": 1069,
-   "errors": 0
-  }
- },
- {
   "date": "20261018",
   "timings": {
    "fetch": 109.43,
@@ -794,6 +766,34 @@
   "fetch": {
    "requests": 492,
    "cache_hits": 936,
+   "errors": 0
+  }
+ },
+ {
+  "date": "20261203",
+  "timings": {
+   "fetch": 98.33,
+   "verify": 0.13,
+   "prior": 0.74,
+   "tnn+ppf": 14.14,
+   "score": 0.17,
+   "holant+nrf": 6.89,
+   "nrf-counters": 0.22,
+   "petra": 10.07,
+   "lfc-claims": 0.04,
+   "total": 130.73,
+   "story": 0.0
+  },
+  "warnings": [
+   {
+    "stage": "tnn",
+    "error": "Alice_Huang_(executive): only 25 days of history"
+   }
+  ],
+  "stories": 24,
+  "fetch": {
+   "requests": 469,
+   "cache_hits": 1090,
    "errors": 0
   }
  }
