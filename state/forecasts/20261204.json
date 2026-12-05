@@ -1,0 +1,208 @@
+{
+ "issued_by_run": "20261204",
+ "provenance": {
+  "run_date": "20261204",
+  "generator": "nbe.run",
+  "prior_events": 4412
+ },
+ "forecasts": [
+  {
+   "article": "Warren_Buffett",
+   "method": "formula",
+   "forecast": 860066,
+   "guarded": false,
+   "naive": 208979,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Michael_Caine",
+   "method": "formula",
+   "forecast": 1072945,
+   "guarded": false,
+   "naive": 208019,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Jensen_Huang",
+   "method": "prior",
+   "forecast": 117899,
+   "guarded": true,
+   "naive": 175820,
+   "lo": 91407.10562414267,
+   "hi": 153279.7096721579
+  },
+  {
+   "article": "Maatrubhumi:_May_War_Rest_in_Peace",
+   "method": "prior",
+   "forecast": 109035,
+   "guarded": true,
+   "naive": 162602,
+   "lo": 84535.19615912209,
+   "hi": 141756.26977654544
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 107119,
+   "guarded": true,
+   "naive": 107289,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "John_Kennedy_(Louisiana_politician)",
+   "method": "prior",
+   "forecast": 53014,
+   "guarded": true,
+   "naive": 106377,
+   "lo": 38233.953023851434,
+   "hi": 73596.77051106733
+  },
+  {
+   "article": "Chi_McBride",
+   "method": "formula",
+   "forecast": 223422,
+   "guarded": false,
+   "naive": 95361,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Eetha",
+   "method": "prior",
+   "forecast": 61658,
+   "guarded": true,
+   "naive": 90311,
+   "lo": 40418.974636559884,
+   "hi": 107692.01072209494
+  },
+  {
+   "article": "Scene_(2026_film)",
+   "method": "formula",
+   "forecast": 34355,
+   "guarded": false,
+   "naive": 87989,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Lisa_Bonet",
+   "method": "prior",
+   "forecast": 43507,
+   "guarded": true,
+   "naive": 87300,
+   "lo": 31377.309935251327,
+   "hi": 60398.37620553483
+  },
+  {
+   "article": "Nidal_Hasan",
+   "method": "prior",
+   "forecast": 41419,
+   "guarded": true,
+   "naive": 83110,
+   "lo": 29871.34282610238,
+   "hi": 57499.53088707903
+  },
+  {
+   "article": "Emma_Corrin",
+   "method": "prior",
+   "forecast": 53775,
+   "guarded": true,
+   "naive": 80193,
+   "lo": 41691.5596707819,
+   "hi": 69912.18153645408
+  },
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 64191,
+   "guarded": true,
+   "naive": 79604,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Shakira_Caine",
+   "method": "formula",
+   "forecast": 270724,
+   "guarded": false,
+   "naive": 76417,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Priya_Saroj",
+   "method": "formula",
+   "forecast": 173719,
+   "guarded": true,
+   "naive": 75569,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Pride_and_Prejudice_(2026_TV_series)",
+   "method": "prior",
+   "forecast": 35820,
+   "guarded": true,
+   "naive": 71875,
+   "lo": 25833.266341308008,
+   "hi": 49726.61271217429
+  },
+  {
+   "article": "Madan_Mitra",
+   "method": "prior",
+   "forecast": 27344,
+   "guarded": true,
+   "naive": 69503,
+   "lo": 7977.4181439977965,
+   "hi": 48915.735993496775
+  },
+  {
+   "article": "Elizabeth_Holmes",
+   "method": "formula",
+   "forecast": 85575,
+   "guarded": false,
+   "naive": 68056,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "You_Can_See_Everything",
+   "method": "formula",
+   "forecast": 72096,
+   "guarded": true,
+   "naive": 66525,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "David_Jason",
+   "method": "prior",
+   "forecast": 32931,
+   "guarded": true,
+   "naive": 66078,
+   "lo": 23749.712324187138,
+   "hi": 45715.96681453987
+  },
+  {
+   "article": "Johnson_Wen",
+   "method": "prior",
+   "forecast": 25301,
+   "guarded": true,
+   "naive": 64311,
+   "lo": 7381.490558085871,
+   "hi": 45261.64190722373
+  },
+  {
+   "article": "Justin_Tucker",
+   "method": "prior",
+   "forecast": 31401,
+   "guarded": true,
+   "naive": 59876,
+   "lo": 15778.021842621114,
+   "hi": 70728.82302122813
+  }
+ ]
+}
