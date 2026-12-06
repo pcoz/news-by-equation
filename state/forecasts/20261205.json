@@ -1,0 +1,217 @@
+{
+ "issued_by_run": "20261205",
+ "provenance": {
+  "run_date": "20261205",
+  "generator": "nbe.run",
+  "prior_events": 4417
+ },
+ "forecasts": [
+  {
+   "article": "Nidal_Hasan",
+   "method": "prior",
+   "forecast": 275693,
+   "guarded": true,
+   "naive": 525694,
+   "lo": 138526.4782973957,
+   "hi": 620978.6540403751
+  },
+  {
+   "article": "Maatrubhumi:_May_War_Rest_in_Peace",
+   "method": "prior",
+   "forecast": 108754,
+   "guarded": true,
+   "naive": 218221,
+   "lo": 78432.85167675235,
+   "hi": 150975.876906621
+  },
+  {
+   "article": "Eetha",
+   "method": "prior",
+   "forecast": 104780,
+   "guarded": true,
+   "naive": 156287,
+   "lo": 81277.00125659221,
+   "hi": 136326.7419671746
+  },
+  {
+   "article": "Michael_Caine",
+   "method": "formula",
+   "forecast": 0,
+   "guarded": false,
+   "naive": 153230,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 188526,
+   "guarded": true,
+   "naive": 145213,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Warren_Buffett",
+   "method": "formula",
+   "forecast": 138529,
+   "guarded": true,
+   "naive": 134235,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "2009_Fort_Hood_shooting",
+   "method": "prior",
+   "forecast": 64442,
+   "guarded": true,
+   "naive": 122878,
+   "lo": 32379.781013721647,
+   "hi": 145150.24910151766
+  },
+  {
+   "article": "Scene_(2026_film)",
+   "method": "formula",
+   "forecast": 40408,
+   "guarded": false,
+   "naive": 119743,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Mike_Waltz",
+   "method": "prior",
+   "forecast": 60377,
+   "guarded": true,
+   "naive": 115128,
+   "lo": 30337.56594791375,
+   "hi": 135995.52302738916
+  },
+  {
+   "article": "Blaise_Metreweli",
+   "method": "prior",
+   "forecast": 68226,
+   "guarded": true,
+   "naive": 101764,
+   "lo": 52922.33362900209,
+   "hi": 88767.16917944266
+  },
+  {
+   "article": "Marlyne_Barrett",
+   "method": "prior",
+   "forecast": 39254,
+   "guarded": true,
+   "naive": 99776,
+   "lo": 11452.093761931486,
+   "hi": 70221.6663235707
+  },
+  {
+   "article": "Elizabeth_Holmes",
+   "method": "formula",
+   "forecast": 85939,
+   "guarded": false,
+   "naive": 94515,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Murder_of_Tara_Lynn_Grant",
+   "method": "prior",
+   "forecast": 38708,
+   "guarded": true,
+   "naive": 93464,
+   "lo": 26143.784404904214,
+   "hi": 54753.82713592836
+  },
+  {
+   "article": "Priya_Saroj",
+   "method": "formula",
+   "forecast": 132805,
+   "guarded": true,
+   "naive": 89935,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Emma_Corrin",
+   "method": "formula",
+   "forecast": 85487,
+   "guarded": true,
+   "naive": 84578,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "You_Can_See_Everything",
+   "method": "formula",
+   "forecast": 72492,
+   "guarded": true,
+   "naive": 83359,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Jensen_Huang",
+   "method": "formula",
+   "forecast": 86001,
+   "guarded": false,
+   "naive": 83070,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Pride_and_Prejudice_(2026_TV_series)",
+   "method": "formula",
+   "forecast": 75284,
+   "guarded": true,
+   "naive": 76140,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "John_Wayne",
+   "method": "formula",
+   "forecast": 62008,
+   "guarded": false,
+   "naive": 75028,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 65521,
+   "guarded": true,
+   "naive": 74533,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Bigg_Boss_(Hindi_TV_series)_season_20",
+   "method": "prior",
+   "forecast": 49276,
+   "guarded": true,
+   "naive": 72139,
+   "lo": 32286.055823093102,
+   "hi": 85885.55480607082
+  },
+  {
+   "article": "Jake_Dickert",
+   "method": "prior",
+   "forecast": 33287,
+   "guarded": true,
+   "naive": 68304,
+   "lo": 18435.935591369067,
+   "hi": 74615.51931752771
+  },
+  {
+   "article": "Billie_Holiday",
+   "method": "prior",
+   "forecast": 42574,
+   "guarded": true,
+   "naive": 63502,
+   "lo": 33024.193527267904,
+   "hi": 55391.816135696
+  }
+ ]
+}
