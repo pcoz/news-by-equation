@@ -1,0 +1,199 @@
+{
+ "issued_by_run": "20261210",
+ "provenance": {
+  "run_date": "20261210",
+  "generator": "nbe.run",
+  "prior_events": 4483
+ },
+ "forecasts": [
+  {
+   "article": "Eamonn_Holmes",
+   "method": "prior",
+   "forecast": 192949,
+   "guarded": true,
+   "naive": 490657,
+   "lo": 54127.10565912219,
+   "hi": 347482.54487729206
+  },
+  {
+   "article": "Gadi_Eisenkot",
+   "method": "prior",
+   "forecast": 127913,
+   "guarded": true,
+   "naive": 263558,
+   "lo": 71290.62196627767,
+   "hi": 285224.1255654941
+  },
+  {
+   "article": "Don_McLean",
+   "method": "prior",
+   "forecast": 100716,
+   "guarded": true,
+   "naive": 192046,
+   "lo": 50573.37845849802,
+   "hi": 225637.14170719436
+  },
+  {
+   "article": "Benjamin_Netanyahu",
+   "method": "prior",
+   "forecast": 76881,
+   "guarded": true,
+   "naive": 158409,
+   "lo": 42848.54238936432,
+   "hi": 171431.21630420763
+  },
+  {
+   "article": "Jake_Dickert",
+   "method": "formula",
+   "forecast": 345926,
+   "guarded": true,
+   "naive": 140057,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "prior",
+   "forecast": 67933,
+   "guarded": true,
+   "naive": 139972,
+   "lo": 37861.46099858027,
+   "hi": 151478.57892248893
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 90031,
+   "guarded": true,
+   "naive": 103101,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ruth_Langsford",
+   "method": "prior",
+   "forecast": 37756,
+   "guarded": true,
+   "naive": 96010,
+   "lo": 10591.397685821912,
+   "hi": 67994.13670582263
+  },
+  {
+   "article": "Eetha",
+   "method": "formula",
+   "forecast": 69409,
+   "guarded": true,
+   "naive": 90783,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "prior",
+   "forecast": 60552,
+   "guarded": true,
+   "naive": 89322,
+   "lo": 39715.90181311867,
+   "hi": 105941.31342949677
+  },
+  {
+   "article": "Nicky_Hilton",
+   "method": "formula",
+   "forecast": 90149,
+   "guarded": true,
+   "naive": 88165,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Time_Person_of_the_Year",
+   "method": "prior",
+   "forecast": 41284,
+   "guarded": true,
+   "naive": 85064,
+   "lo": 23009.22554784694,
+   "hi": 92056.79591248678
+  },
+  {
+   "article": "Louis_Slotin",
+   "method": "prior",
+   "forecast": 39689,
+   "guarded": true,
+   "naive": 75680,
+   "lo": 19929.565217391304,
+   "hi": 88917.33691095085
+  },
+  {
+   "article": "Dario_Amodei",
+   "method": "prior",
+   "forecast": 48008,
+   "guarded": true,
+   "naive": 70818,
+   "lo": 31488.33136966747,
+   "hi": 83994.44632285554
+  },
+  {
+   "article": "Maatrubhumi:_May_War_Rest_in_Peace",
+   "method": "formula",
+   "forecast": 51777,
+   "guarded": true,
+   "naive": 68736,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Game_Awards_2026",
+   "method": "prior",
+   "forecast": 32055,
+   "guarded": true,
+   "naive": 66047,
+   "lo": 17865.258155725653,
+   "hi": 71476.47888215948
+  },
+  {
+   "article": "Frank_Miller",
+   "method": "formula",
+   "forecast": 147797,
+   "guarded": false,
+   "naive": 65607,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Anthony_Joshua",
+   "method": "formula",
+   "forecast": 72352,
+   "guarded": true,
+   "naive": 61975,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "James_Rothschild",
+   "method": "formula",
+   "forecast": 64303,
+   "guarded": true,
+   "naive": 61444,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Alexandria_Ocasio-Cortez",
+   "method": "formula",
+   "forecast": 135150,
+   "guarded": false,
+   "naive": 61411,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Mel_Brooks",
+   "method": "prior",
+   "forecast": 39944,
+   "guarded": true,
+   "naive": 59429,
+   "lo": 31010.770134228187,
+   "hi": 52000.375
+  }
+ ]
+}

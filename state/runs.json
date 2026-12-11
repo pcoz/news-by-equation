@@ -1,33 +1,5 @@
 [
  {
-  "date": "20261020",
-  "timings": {
-   "fetch": 83.79,
-   "verify": 0.12,
-   "prior": 0.41,
-   "tnn+ppf": 10.36,
-   "score": 0.02,
-   "holant+nrf": 30.66,
-   "nrf-counters": 0.21,
-   "petra": 10.54,
-   "lfc-claims": 0.03,
-   "total": 136.16,
-   "story": 0.0
-  },
-  "warnings": [
-   {
-    "stage": "tnn",
-    "error": "2026_French_student_protests: only 7 days of history"
-   }
-  ],
-  "stories": 24,
-  "fetch": {
-   "requests": 448,
-   "cache_hits": 1068,
-   "errors": 0
-  }
- },
- {
   "date": "20261022",
   "timings": {
    "fetch": 84.2,
@@ -782,6 +754,34 @@
   "fetch": {
    "requests": 468,
    "cache_hits": 1081,
+   "errors": 0
+  }
+ },
+ {
+  "date": "20261210",
+  "timings": {
+   "fetch": 75.05,
+   "verify": 0.14,
+   "prior": 1.45,
+   "tnn+ppf": 8.4,
+   "score": 0.0,
+   "holant+nrf": 42.64,
+   "nrf-counters": 0.13,
+   "petra": 9.9,
+   "lfc-claims": 0.03,
+   "total": 137.74,
+   "story": 0.0
+  },
+  "warnings": [
+   {
+    "stage": "tnn",
+    "error": "Killing_of_Jacky_Jie_Cai_Liang: only 5 days of history"
+   }
+  ],
+  "stories": 24,
+  "fetch": {
+   "requests": 525,
+   "cache_hits": 1044,
    "errors": 0
   }
  }
