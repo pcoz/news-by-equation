@@ -1,0 +1,199 @@
+{
+ "issued_by_run": "20261211",
+ "provenance": {
+  "run_date": "20261211",
+  "generator": "nbe.run",
+  "prior_events": 4493
+ },
+ "forecasts": [
+  {
+   "article": "The_Game_Awards_2026",
+   "method": "prior",
+   "forecast": 201113,
+   "guarded": true,
+   "naive": 403393,
+   "lo": 145146.56827856015,
+   "hi": 280134.02777777775
+  },
+  {
+   "article": "Don_McLean",
+   "method": "prior",
+   "forecast": 163017,
+   "guarded": true,
+   "naive": 393476,
+   "lo": 110112.37797927536,
+   "hi": 230287.65916610026
+  },
+  {
+   "article": "Gadi_Eisenkot",
+   "method": "prior",
+   "forecast": 185173,
+   "guarded": true,
+   "naive": 371420,
+   "lo": 133642.22579475303,
+   "hi": 257930.55555555553
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "prior",
+   "forecast": 112820,
+   "guarded": true,
+   "naive": 226294,
+   "lo": 81423.81628344688,
+   "hi": 157148.6111111111
+  },
+  {
+   "article": "Benjamin_Netanyahu",
+   "method": "prior",
+   "forecast": 102779,
+   "guarded": true,
+   "naive": 206154,
+   "lo": 74177.15636339324,
+   "hi": 143162.5
+  },
+  {
+   "article": "Punch_(monkey)",
+   "method": "prior",
+   "forecast": 65201,
+   "guarded": true,
+   "naive": 164041,
+   "lo": 18596.204848741752,
+   "hi": 120675.87342704233
+  },
+  {
+   "article": "Eamonn_Holmes",
+   "method": "prior",
+   "forecast": 53306,
+   "guarded": true,
+   "naive": 160008,
+   "lo": 43168.88182314501,
+   "hi": 68640.13292452281
+  },
+  {
+   "article": "Manni_L._Perez",
+   "method": "prior",
+   "forecast": 105366,
+   "guarded": true,
+   "naive": 155217,
+   "lo": 69093.06607017003,
+   "hi": 184398.33202640776
+  },
+  {
+   "article": "Jake_Dickert",
+   "method": "prior",
+   "forecast": 64368,
+   "guarded": true,
+   "naive": 129110,
+   "lo": 46455.62374767262,
+   "hi": 89659.72222222222
+  },
+  {
+   "article": "Tyson_Fury",
+   "method": "formula",
+   "forecast": 206248,
+   "guarded": true,
+   "naive": 113078,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Anthony_Joshua",
+   "method": "formula",
+   "forecast": 172415,
+   "guarded": true,
+   "naive": 109759,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 99431,
+   "guarded": true,
+   "naive": 108871,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Grand_Theft_Auto_VI",
+   "method": "formula",
+   "forecast": 61360,
+   "guarded": false,
+   "naive": 107073,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Game_Awards",
+   "method": "prior",
+   "forecast": 60314,
+   "guarded": true,
+   "naive": 89739,
+   "lo": 46813.844999999994,
+   "hi": 78521.625
+  },
+  {
+   "article": "Kelsey_Grammer",
+   "method": "prior",
+   "forecast": 56160,
+   "guarded": true,
+   "naive": 83558,
+   "lo": 43589.42333333333,
+   "hi": 73113.25
+  },
+  {
+   "article": "Eetha",
+   "method": "formula",
+   "forecast": 66540,
+   "guarded": true,
+   "naive": 80271,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "American_Pie_(song)",
+   "method": "prior",
+   "forecast": 39664,
+   "guarded": true,
+   "naive": 79558,
+   "lo": 28626.105755691566,
+   "hi": 55248.61111111111
+  },
+  {
+   "article": "Zaire_Wade",
+   "method": "prior",
+   "forecast": 37956,
+   "guarded": true,
+   "naive": 76133,
+   "lo": 27393.74179212733,
+   "hi": 52870.13888888889
+  },
+  {
+   "article": "Patsy_Ramsey",
+   "method": "prior",
+   "forecast": 36003,
+   "guarded": true,
+   "naive": 72214,
+   "lo": 25983.629566373096,
+   "hi": 50148.61111111111
+  },
+  {
+   "article": "Yashar_(political_party)",
+   "method": "prior",
+   "forecast": 34698,
+   "guarded": true,
+   "naive": 69597,
+   "lo": 25041.99555392124,
+   "hi": 48331.25
+  },
+  {
+   "article": "John_Bennett_Ramsey",
+   "method": "prior",
+   "forecast": 32434,
+   "guarded": true,
+   "naive": 65056,
+   "lo": 23408.078836097822,
+   "hi": 45177.777777777774
+  }
+ ]
+}
