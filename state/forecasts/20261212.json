@@ -1,0 +1,208 @@
+{
+ "issued_by_run": "20261212",
+ "provenance": {
+  "run_date": "20261212",
+  "generator": "nbe.run",
+  "prior_events": 4499
+ },
+ "forecasts": [
+  {
+   "article": "Anthony_Joshua",
+   "method": "formula",
+   "forecast": 1530499,
+   "guarded": true,
+   "naive": 440358,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Tyson_Fury",
+   "method": "formula",
+   "forecast": 1066549,
+   "guarded": true,
+   "naive": 384550,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 255077,
+   "guarded": true,
+   "naive": 262032,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Martin_Bakole",
+   "method": "prior",
+   "forecast": 122345,
+   "guarded": true,
+   "naive": 231750,
+   "lo": 61038.974574429165,
+   "hi": 273388.34225581755
+  },
+  {
+   "article": "Deontay_Wilder",
+   "method": "prior",
+   "forecast": 113741,
+   "guarded": true,
+   "naive": 215453,
+   "lo": 56746.624332187646,
+   "hi": 254163.27294085288
+  },
+  {
+   "article": "Wrestlepalooza_(2026)",
+   "method": "prior",
+   "forecast": 100418,
+   "guarded": true,
+   "naive": 206907,
+   "lo": 55966.91703221536,
+   "hi": 225297.96597976098
+  },
+  {
+   "article": "Oleksandr_Usyk",
+   "method": "prior",
+   "forecast": 83183,
+   "guarded": true,
+   "naive": 171394,
+   "lo": 46360.895367578276,
+   "hi": 186628.38657529786
+  },
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 128839,
+   "guarded": true,
+   "naive": 115046,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Gadi_Eisenkot",
+   "method": "formula",
+   "forecast": 249347,
+   "guarded": false,
+   "naive": 113072,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Don_McLean",
+   "method": "formula",
+   "forecast": 247377,
+   "guarded": false,
+   "naive": 101258,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 95431,
+   "guarded": true,
+   "naive": 97483,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Eetha",
+   "method": "formula",
+   "forecast": 74132,
+   "guarded": true,
+   "naive": 87381,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Patsy_Ramsey",
+   "method": "formula",
+   "forecast": 86706,
+   "guarded": true,
+   "naive": 86513,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "John_Nellis",
+   "method": "prior",
+   "forecast": 41550,
+   "guarded": true,
+   "naive": 85612,
+   "lo": 23157.45576980006,
+   "hi": 93221.63804733187
+  },
+  {
+   "article": "John_Bennett_Ramsey",
+   "method": "formula",
+   "forecast": 83371,
+   "guarded": true,
+   "naive": 81746,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Daniel_Dubois",
+   "method": "prior",
+   "forecast": 36833,
+   "guarded": true,
+   "naive": 75893,
+   "lo": 20528.53327497823,
+   "hi": 82638.76298096246
+  },
+  {
+   "article": "Manni_L._Perez",
+   "method": "prior",
+   "forecast": 48210,
+   "guarded": true,
+   "naive": 71728,
+   "lo": 37425.92935123043,
+   "hi": 62762.0
+  },
+  {
+   "article": "Ethel_Caterham",
+   "method": "prior",
+   "forecast": 32722,
+   "guarded": true,
+   "naive": 65633,
+   "lo": 23615.493740004084,
+   "hi": 45651.49623712371
+  },
+  {
+   "article": "George_Michael",
+   "method": "prior",
+   "forecast": 44303,
+   "guarded": true,
+   "naive": 65434,
+   "lo": 29074.14545292865,
+   "hi": 77648.43146100763
+  },
+  {
+   "article": "Benjamin_Netanyahu",
+   "method": "formula",
+   "forecast": 143242,
+   "guarded": false,
+   "naive": 65164,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Game_Awards_2026",
+   "method": "formula",
+   "forecast": 232887,
+   "guarded": false,
+   "naive": 62376,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "2027_PDC_World_Darts_Championship",
+   "method": "prior",
+   "forecast": 40579,
+   "guarded": true,
+   "naive": 60375,
+   "lo": 31502.20952181208,
+   "hi": 52828.125
+  }
+ ]
+}

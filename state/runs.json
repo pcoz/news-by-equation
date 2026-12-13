@@ -1,33 +1,5 @@
 [
  {
-  "date": "20261024",
-  "timings": {
-   "fetch": 86.99,
-   "verify": 0.07,
-   "prior": 0.25,
-   "tnn+ppf": 5.54,
-   "score": 0.0,
-   "holant+nrf": 10.65,
-   "nrf-counters": 0.12,
-   "petra": 6.08,
-   "lfc-claims": 0.02,
-   "total": 109.71,
-   "story": 0.0
-  },
-  "warnings": [
-   {
-    "stage": "tnn",
-    "error": "Billy_Evans_(businessman): only 5 days of history"
-   }
-  ],
-  "stories": 24,
-  "fetch": {
-   "requests": 460,
-   "cache_hits": 998,
-   "errors": 0
-  }
- },
- {
   "date": "20261025",
   "timings": {
    "fetch": 93.03,
@@ -782,6 +754,38 @@
   "fetch": {
    "requests": 463,
    "cache_hits": 1081,
+   "errors": 0
+  }
+ },
+ {
+  "date": "20261212",
+  "timings": {
+   "fetch": 84.54,
+   "verify": 0.09,
+   "prior": 0.57,
+   "tnn+ppf": 7.17,
+   "score": 0.31,
+   "holant+nrf": 8.3,
+   "nrf-counters": 0.09,
+   "petra": 7.61,
+   "lfc-claims": 0.02,
+   "total": 108.7,
+   "story": 0.0
+  },
+  "warnings": [
+   {
+    "stage": "tnn",
+    "error": "Killing_of_Jacky_Jie_Cai_Liang: only 7 days of history"
+   },
+   {
+    "stage": "tnn",
+    "error": "2026_Milwaukee_Islamic_Dawa_Center_shooting: only 2 days of history"
+   }
+  ],
+  "stories": 24,
+  "fetch": {
+   "requests": 474,
+   "cache_hits": 1069,
    "errors": 0
   }
  }
