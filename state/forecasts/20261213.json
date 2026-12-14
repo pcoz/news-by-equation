@@ -1,0 +1,190 @@
+{
+ "issued_by_run": "20261213",
+ "provenance": {
+  "run_date": "20261213",
+  "generator": "nbe.run",
+  "prior_events": 4518
+ },
+ "forecasts": [
+  {
+   "article": "Lee_Majors",
+   "method": "prior",
+   "forecast": 293337,
+   "guarded": true,
+   "naive": 735726,
+   "lo": 87002.49208410046,
+   "hi": 552837.9585708925
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 290535,
+   "guarded": true,
+   "naive": 305916,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "UFC_335",
+   "method": "prior",
+   "forecast": 142262,
+   "guarded": true,
+   "naive": 211554,
+   "lo": 110452.77002914509,
+   "hi": 185321.0534929977
+  },
+  {
+   "article": "Deen_Castronovo",
+   "method": "prior",
+   "forecast": 59827,
+   "guarded": true,
+   "naive": 150053,
+   "lo": 17744.35719914143,
+   "hi": 112752.56576149017
+  },
+  {
+   "article": "Diego_Lopes_(fighter)",
+   "method": "prior",
+   "forecast": 69056,
+   "guarded": true,
+   "naive": 131677,
+   "lo": 34666.86135544201,
+   "hi": 155126.49670888088
+  },
+  {
+   "article": "Dick_Van_Dyke",
+   "method": "prior",
+   "forecast": 63147,
+   "guarded": true,
+   "naive": 130299,
+   "lo": 35173.711157185986,
+   "hi": 141664.5485503925
+  },
+  {
+   "article": "Farrah_Fawcett",
+   "method": "prior",
+   "forecast": 51107,
+   "guarded": true,
+   "naive": 105455,
+   "lo": 28467.169434002168,
+   "hi": 114653.48903200823
+  },
+  {
+   "article": "Karen_Velez",
+   "method": "prior",
+   "forecast": 41791,
+   "guarded": true,
+   "naive": 104816,
+   "lo": 12394.90409512111,
+   "hi": 78760.65745340883
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 96296,
+   "guarded": true,
+   "naive": 100676,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Patsy_Ramsey",
+   "method": "formula",
+   "forecast": 97156,
+   "guarded": true,
+   "naive": 100486,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Jake_Lang",
+   "method": "prior",
+   "forecast": 49596,
+   "guarded": true,
+   "naive": 99408,
+   "lo": 35768.26962590393,
+   "hi": 69256.170033617
+  },
+  {
+   "article": "John_Bennett_Ramsey",
+   "method": "formula",
+   "forecast": 93712,
+   "guarded": true,
+   "naive": 95503,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Slayyyter",
+   "method": "prior",
+   "forecast": 63302,
+   "guarded": true,
+   "naive": 93621,
+   "lo": 41522.53594351733,
+   "hi": 110887.89198113207
+  },
+  {
+   "article": "Eetha",
+   "method": "formula",
+   "forecast": 79107,
+   "guarded": true,
+   "naive": 90067,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Alex_Pereira",
+   "method": "prior",
+   "forecast": 40082,
+   "guarded": true,
+   "naive": 82706,
+   "lo": 22326.164859025965,
+   "hi": 89920.16939814397
+  },
+  {
+   "article": "Jeremiah_Smith_(American_football)",
+   "method": "prior",
+   "forecast": 37720,
+   "guarded": true,
+   "naive": 77831,
+   "lo": 21010.177461645468,
+   "hi": 84619.9393565998
+  },
+  {
+   "article": "Gadi_Eisenkot",
+   "method": "formula",
+   "forecast": 205921,
+   "guarded": false,
+   "naive": 75626,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Virat_Kohli",
+   "method": "prior",
+   "forecast": 35290,
+   "guarded": true,
+   "naive": 72817,
+   "lo": 19656.667551806324,
+   "hi": 79168.58480720443
+  },
+  {
+   "article": "Charles_Oliveira",
+   "method": "prior",
+   "forecast": 46320,
+   "guarded": true,
+   "naive": 68881,
+   "lo": 35962.90900846849,
+   "hi": 60339.67443608333
+  },
+  {
+   "article": "2027_PDC_World_Darts_Championship",
+   "method": "formula",
+   "forecast": 65664,
+   "guarded": true,
+   "naive": 67886,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
