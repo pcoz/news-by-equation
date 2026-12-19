@@ -1,0 +1,208 @@
+{
+ "issued_by_run": "20261218",
+ "provenance": {
+  "run_date": "20261218",
+  "generator": "nbe.run",
+  "prior_events": 4546
+ },
+ "forecasts": [
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 1414131,
+   "guarded": true,
+   "naive": 1372452,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 389510,
+   "guarded": true,
+   "naive": 294002,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Avengers:_Secret_Wars",
+   "method": "formula",
+   "forecast": 262339,
+   "guarded": true,
+   "naive": 262411,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 170046,
+   "guarded": true,
+   "naive": 182134,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Harvest_now,_decrypt_later",
+   "method": "prior",
+   "forecast": 52306,
+   "guarded": true,
+   "naive": 126206,
+   "lo": 35372.684062974535,
+   "hi": 73857.26639315939
+  },
+  {
+   "article": "Luigi_Mangione",
+   "method": "prior",
+   "forecast": 55690,
+   "guarded": true,
+   "naive": 115920,
+   "lo": 31270.063895226736,
+   "hi": 124554.9509928284
+  },
+  {
+   "article": "TamilRockers",
+   "method": "prior",
+   "forecast": 47144,
+   "guarded": true,
+   "naive": 98131,
+   "lo": 26471.38233352739,
+   "hi": 105440.83761108734
+  },
+  {
+   "article": "Ah_Meng",
+   "method": "formula",
+   "forecast": 217699,
+   "guarded": false,
+   "naive": 97362,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Howard_Lutnick",
+   "method": "prior",
+   "forecast": 43295,
+   "guarded": true,
+   "naive": 86841,
+   "lo": 31270.552614724154,
+   "hi": 60267.342741935485
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 81877,
+   "guarded": true,
+   "naive": 82770,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "2027_PDC_World_Darts_Championship",
+   "method": "formula",
+   "forecast": 79177,
+   "guarded": true,
+   "naive": 82442,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dune_(2021_film)",
+   "method": "formula",
+   "forecast": 84162,
+   "guarded": true,
+   "naive": 76574,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Secret_Wars",
+   "method": "formula",
+   "forecast": 73195,
+   "guarded": true,
+   "naive": 70652,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dune:_Part_Two",
+   "method": "formula",
+   "forecast": 71726,
+   "guarded": true,
+   "naive": 62783,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Elizabeth_Holmes",
+   "method": "formula",
+   "forecast": 59474,
+   "guarded": false,
+   "naive": 61919,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Florence_Pugh",
+   "method": "formula",
+   "forecast": 60824,
+   "guarded": true,
+   "naive": 59887,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Tommy_Tuberville",
+   "method": "prior",
+   "forecast": 29829,
+   "guarded": true,
+   "naive": 59831,
+   "lo": 21544.52889178569,
+   "hi": 41522.49955197133
+  },
+  {
+   "article": "Doctor_Doom",
+   "method": "formula",
+   "forecast": 63854,
+   "guarded": true,
+   "naive": 59316,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Robert_Downey_Jr.",
+   "method": "formula",
+   "forecast": 69282,
+   "guarded": true,
+   "naive": 56091,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Lucille_Ball",
+   "method": "prior",
+   "forecast": 25310,
+   "guarded": true,
+   "naive": 52684,
+   "lo": 14211.801641270922,
+   "hi": 56608.46306164744
+  },
+  {
+   "article": "Patsy_Ramsey",
+   "method": "formula",
+   "forecast": 47754,
+   "guarded": true,
+   "naive": 52461,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Marvel_Cinematic_Universe:_Phase_Six",
+   "method": "formula",
+   "forecast": 52682,
+   "guarded": true,
+   "naive": 52205,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
