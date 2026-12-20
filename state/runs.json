@@ -1,28 +1,5 @@
 [
  {
-  "date": "20261028",
-  "timings": {
-   "fetch": 93.16,
-   "verify": 0.13,
-   "prior": 0.51,
-   "tnn+ppf": 9.9,
-   "score": 0.14,
-   "holant+nrf": 5.85,
-   "nrf-counters": 0.23,
-   "petra": 10.4,
-   "lfc-claims": 0.03,
-   "total": 120.35,
-   "story": 0.0
-  },
-  "warnings": [],
-  "stories": 24,
-  "fetch": {
-   "requests": 445,
-   "cache_hits": 1067,
-   "errors": 0
-  }
- },
- {
   "date": "20261029",
   "timings": {
    "fetch": 94.11,
@@ -790,6 +767,34 @@
   "fetch": {
    "requests": 531,
    "cache_hits": 1012,
+   "errors": 0
+  }
+ },
+ {
+  "date": "20261219",
+  "timings": {
+   "fetch": 77.13,
+   "verify": 0.13,
+   "prior": 0.73,
+   "tnn+ppf": 12.09,
+   "score": 0.24,
+   "holant+nrf": 3.8,
+   "nrf-counters": 0.13,
+   "petra": 10.17,
+   "lfc-claims": 0.03,
+   "total": 104.45,
+   "story": 0.0
+  },
+  "warnings": [
+   {
+    "stage": "tnn",
+    "error": "Killing_of_Jacky_Liang: only 14 days of history"
+   }
+  ],
+  "stories": 24,
+  "fetch": {
+   "requests": 460,
+   "cache_hits": 1116,
    "errors": 0
   }
  }

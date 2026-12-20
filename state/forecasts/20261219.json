@@ -1,0 +1,208 @@
+{
+ "issued_by_run": "20261219",
+ "provenance": {
+  "run_date": "20261219",
+  "generator": "nbe.run",
+  "prior_events": 4564
+ },
+ "forecasts": [
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 1346693,
+   "guarded": true,
+   "naive": 1142950,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 384793,
+   "guarded": true,
+   "naive": 329988,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Going_postal",
+   "method": "prior",
+   "forecast": 124447,
+   "guarded": true,
+   "naive": 249437,
+   "lo": 89785.35079205577,
+   "hi": 172908.6664517554
+  },
+  {
+   "article": "Avengers:_Secret_Wars",
+   "method": "formula",
+   "forecast": 240112,
+   "guarded": true,
+   "naive": 215420,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 162653,
+   "guarded": true,
+   "naive": 172326,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Luigi_Mangione",
+   "method": "prior",
+   "forecast": 73316,
+   "guarded": true,
+   "naive": 146952,
+   "lo": 52895.66852389253,
+   "hi": 101866.50076940614
+  },
+  {
+   "article": "Tabby_Stoecker",
+   "method": "prior",
+   "forecast": 45744,
+   "guarded": true,
+   "naive": 114911,
+   "lo": 13107.966292691162,
+   "hi": 83813.81031175632
+  },
+  {
+   "article": "Delta_Goodrem",
+   "method": "prior",
+   "forecast": 52435,
+   "guarded": true,
+   "naive": 108393,
+   "lo": 29252.4474550178,
+   "hi": 115619.98622565554
+  },
+  {
+   "article": "Bear_Bachmeier",
+   "method": "prior",
+   "forecast": 38463,
+   "guarded": true,
+   "naive": 96619,
+   "lo": 11021.386944970693,
+   "hi": 70471.9873511812
+  },
+  {
+   "article": "Nick_Cannon",
+   "method": "prior",
+   "forecast": 62910,
+   "guarded": true,
+   "naive": 93551,
+   "lo": 48858.37551558396,
+   "hi": 81879.02846793742
+  },
+  {
+   "article": "Geneviève_Bujold",
+   "method": "prior",
+   "forecast": 38357,
+   "guarded": true,
+   "naive": 92395,
+   "lo": 25898.886243396206,
+   "hi": 54065.783761638784
+  },
+  {
+   "article": "Bigg_Boss_(Tamil_TV_series)_season_10",
+   "method": "prior",
+   "forecast": 61780,
+   "guarded": true,
+   "naive": 91555,
+   "lo": 40248.699947105466,
+   "hi": 107802.5597469554
+  },
+  {
+   "article": "Ray_Gunn",
+   "method": "prior",
+   "forecast": 61417,
+   "guarded": true,
+   "naive": 91332,
+   "lo": 47699.470370058196,
+   "hi": 79936.8839246364
+  },
+  {
+   "article": "Dune_(2021_film)",
+   "method": "formula",
+   "forecast": 100453,
+   "guarded": true,
+   "naive": 87598,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 81702,
+   "guarded": true,
+   "naive": 83540,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Virat_Kohli",
+   "method": "prior",
+   "forecast": 39016,
+   "guarded": true,
+   "naive": 80654,
+   "lo": 21766.41385547965,
+   "hi": 86031.51835491242
+  },
+  {
+   "article": "Kirk_Ferentz",
+   "method": "prior",
+   "forecast": 40906,
+   "guarded": true,
+   "naive": 80254,
+   "lo": 20596.353233754307,
+   "hi": 93885.64528209632
+  },
+  {
+   "article": "Mark_Karmalita",
+   "method": "prior",
+   "forecast": 37164,
+   "guarded": true,
+   "naive": 76825,
+   "lo": 20733.066487058597,
+   "hi": 81947.22391469916
+  },
+  {
+   "article": "2027_PDC_World_Darts_Championship",
+   "method": "formula",
+   "forecast": 79209,
+   "guarded": true,
+   "naive": 75472,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Kalani_Sitake",
+   "method": "prior",
+   "forecast": 38156,
+   "guarded": true,
+   "naive": 74860,
+   "lo": 19212.039313664707,
+   "hi": 87575.44054897861
+  },
+  {
+   "article": "Dune:_Part_Two",
+   "method": "formula",
+   "forecast": 84119,
+   "guarded": true,
+   "naive": 73452,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "John_Nellis",
+   "method": "formula",
+   "forecast": 16900,
+   "guarded": false,
+   "naive": 70543,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
