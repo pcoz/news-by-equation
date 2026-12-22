@@ -1,0 +1,190 @@
+{
+ "issued_by_run": "20261221",
+ "provenance": {
+  "run_date": "20261221",
+  "generator": "nbe.run",
+  "prior_events": 4578
+ },
+ "forecasts": [
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 689999,
+   "guarded": true,
+   "naive": 879746,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Frankie_Valli",
+   "method": "prior",
+   "forecast": 251928,
+   "guarded": true,
+   "naive": 633832,
+   "lo": 72749.9949217503,
+   "hi": 458333.96673815703
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 335472,
+   "guarded": true,
+   "naive": 299921,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 129914,
+   "guarded": true,
+   "naive": 132081,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Nick_Cannon",
+   "method": "formula",
+   "forecast": 109656,
+   "guarded": true,
+   "naive": 109476,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Four_Seasons_(band)",
+   "method": "prior",
+   "forecast": 49244,
+   "guarded": true,
+   "naive": 97393,
+   "lo": 25245.34991606028,
+   "hi": 112553.94768121191
+  },
+  {
+   "article": "2027_PDC_World_Darts_Championship",
+   "method": "formula",
+   "forecast": 100396,
+   "guarded": true,
+   "naive": 97065,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Bob_Gaudio",
+   "method": "prior",
+   "forecast": 42754,
+   "guarded": true,
+   "naive": 84558,
+   "lo": 21918.37501876136,
+   "hi": 97720.95230692059
+  },
+  {
+   "article": "Ray_Gunn",
+   "method": "formula",
+   "forecast": 90058,
+   "guarded": true,
+   "naive": 82501,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Carlos_Tevez",
+   "method": "prior",
+   "forecast": 54278,
+   "guarded": true,
+   "naive": 80721,
+   "lo": 42165.98459351359,
+   "hi": 70630.875
+  },
+  {
+   "article": "Carol_Kirkwood",
+   "method": "prior",
+   "forecast": 31904,
+   "guarded": true,
+   "naive": 80269,
+   "lo": 9213.11852726586,
+   "hi": 58043.786328404254
+  },
+  {
+   "article": "Dune_(2021_film)",
+   "method": "formula",
+   "forecast": 101215,
+   "guarded": true,
+   "naive": 78469,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Mariah_Carey",
+   "method": "formula",
+   "forecast": 79040,
+   "guarded": true,
+   "naive": 78038,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Timothée_Chalamet",
+   "method": "prior",
+   "forecast": 51119,
+   "guarded": true,
+   "naive": 76022,
+   "lo": 39711.38217772439,
+   "hi": 66519.25
+  },
+  {
+   "article": "Florence_Pugh",
+   "method": "formula",
+   "forecast": 70498,
+   "guarded": true,
+   "naive": 69664,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Winter_solstice",
+   "method": "prior",
+   "forecast": 46745,
+   "guarded": true,
+   "naive": 69518,
+   "lo": 36313.907371958696,
+   "hi": 60828.25
+  },
+  {
+   "article": "Ramayana_(2026_film)",
+   "method": "formula",
+   "forecast": 77985,
+   "guarded": true,
+   "naive": 68028,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dune:_Part_Two",
+   "method": "formula",
+   "forecast": 82861,
+   "guarded": true,
+   "naive": 67618,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ah_Meng",
+   "method": "formula",
+   "forecast": 62880,
+   "guarded": true,
+   "naive": 66764,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Anya_Taylor-Joy",
+   "method": "formula",
+   "forecast": 64444,
+   "guarded": true,
+   "naive": 64796,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}

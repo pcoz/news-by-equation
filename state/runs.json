@@ -1,28 +1,5 @@
 [
  {
-  "date": "20261029",
-  "timings": {
-   "fetch": 94.11,
-   "verify": 0.13,
-   "prior": 0.43,
-   "tnn+ppf": 5.1,
-   "score": 0.21,
-   "holant+nrf": 14.63,
-   "nrf-counters": 0.24,
-   "petra": 10.39,
-   "lfc-claims": 0.03,
-   "total": 125.27,
-   "story": 0.0
-  },
-  "warnings": [],
-  "stories": 24,
-  "fetch": {
-   "requests": 467,
-   "cache_hits": 1016,
-   "errors": 0
-  }
- },
- {
   "date": "20261030",
   "timings": {
    "fetch": 77.23,
@@ -795,6 +772,29 @@
   "fetch": {
    "requests": 460,
    "cache_hits": 1116,
+   "errors": 0
+  }
+ },
+ {
+  "date": "20261221",
+  "timings": {
+   "fetch": 111.62,
+   "verify": 0.1,
+   "prior": 1.27,
+   "tnn+ppf": 11.35,
+   "score": 0.0,
+   "holant+nrf": 10.55,
+   "nrf-counters": 0.09,
+   "petra": 7.64,
+   "lfc-claims": 0.02,
+   "total": 142.65,
+   "story": 0.0
+  },
+  "warnings": [],
+  "stories": 24,
+  "fetch": {
+   "requests": 476,
+   "cache_hits": 1073,
    "errors": 0
   }
  }
