@@ -1,0 +1,208 @@
+{
+ "issued_by_run": "20261222",
+ "provenance": {
+  "run_date": "20261222",
+  "generator": "nbe.run",
+  "prior_events": 4597
+ },
+ "forecasts": [
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 542119,
+   "guarded": true,
+   "naive": 723906,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Tommy_DeVito_(American_football)",
+   "method": "prior",
+   "forecast": 122025,
+   "guarded": true,
+   "naive": 241253,
+   "lo": 62594.6957745709,
+   "hi": 281824.76890846837
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 298988,
+   "guarded": true,
+   "naive": 230553,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Frankie_Valli",
+   "method": "prior",
+   "forecast": 61565,
+   "guarded": true,
+   "naive": 186284,
+   "lo": 49553.878608087354,
+   "hi": 78771.07400851948
+  },
+  {
+   "article": "The_Legend_of_Zelda_(film)",
+   "method": "prior",
+   "forecast": 92688,
+   "guarded": true,
+   "naive": 183252,
+   "lo": 47545.95047556576,
+   "hi": 214069.68017813104
+  },
+  {
+   "article": "Richard_Portnow",
+   "method": "prior",
+   "forecast": 65621,
+   "guarded": true,
+   "naive": 158334,
+   "lo": 44751.395206555906,
+   "hi": 92642.23404255319
+  },
+  {
+   "article": "Rav_Wilding",
+   "method": "prior",
+   "forecast": 48483,
+   "guarded": true,
+   "naive": 121790,
+   "lo": 14613.81072330194,
+   "hi": 88831.21683623677
+  },
+  {
+   "article": "Avengers:_Secret_Wars",
+   "method": "formula",
+   "forecast": 101962,
+   "guarded": true,
+   "naive": 121020,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 108944,
+   "guarded": true,
+   "naive": 108367,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Nick_Cannon",
+   "method": "formula",
+   "forecast": 106263,
+   "guarded": true,
+   "naive": 99390,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "PMSF",
+   "method": "prior",
+   "forecast": 49300,
+   "guarded": true,
+   "naive": 98887,
+   "lo": 35580.65804500455,
+   "hi": 68513.1754459706
+  },
+  {
+   "article": "2027_PDC_World_Darts_Championship",
+   "method": "formula",
+   "forecast": 102632,
+   "guarded": true,
+   "naive": 96379,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Bo_Bragason",
+   "method": "prior",
+   "forecast": 47590,
+   "guarded": true,
+   "naive": 94089,
+   "lo": 24412.01697277796,
+   "hi": 109912.04537074723
+  },
+  {
+   "article": "Sam_Neill",
+   "method": "prior",
+   "forecast": 41146,
+   "guarded": true,
+   "naive": 84979,
+   "lo": 22936.6855618844,
+   "hi": 91309.13716718051
+  },
+  {
+   "article": "Benjamin_Evan_Ainsworth",
+   "method": "prior",
+   "forecast": 41690,
+   "guarded": true,
+   "naive": 82425,
+   "lo": 21385.714578550345,
+   "hi": 96286.49831206455
+  },
+  {
+   "article": "Lauren_Boebert",
+   "method": "prior",
+   "forecast": 54841,
+   "guarded": true,
+   "naive": 81547,
+   "lo": 42616.17443518487,
+   "hi": 71391.81084728955
+  },
+  {
+   "article": "John_McEntee_(political_aide)",
+   "method": "formula",
+   "forecast": 63739,
+   "guarded": true,
+   "naive": 76372,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ray_Gunn",
+   "method": "formula",
+   "forecast": 86534,
+   "guarded": true,
+   "naive": 75879,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Uli_Latukefu",
+   "method": "prior",
+   "forecast": 38376,
+   "guarded": true,
+   "naive": 75873,
+   "lo": 19685.7545916694,
+   "hi": 88632.64163095265
+  },
+  {
+   "article": "Amanda_Bynes",
+   "method": "prior",
+   "forecast": 36384,
+   "guarded": true,
+   "naive": 75144,
+   "lo": 20282.120286920785,
+   "hi": 80741.52206181071
+  },
+  {
+   "article": "Dune_(2021_film)",
+   "method": "formula",
+   "forecast": 80662,
+   "guarded": true,
+   "naive": 67964,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Mariah_Carey",
+   "method": "formula",
+   "forecast": 74682,
+   "guarded": true,
+   "naive": 67438,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
