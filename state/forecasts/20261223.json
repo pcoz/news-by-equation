@@ -1,0 +1,226 @@
+{
+ "issued_by_run": "20261223",
+ "provenance": {
+  "run_date": "20261223",
+  "generator": "nbe.run",
+  "prior_events": 4606
+ },
+ "forecasts": [
+  {
+   "article": "Clint_Eastwood",
+   "method": "prior",
+   "forecast": 1650026,
+   "guarded": true,
+   "naive": 4144898,
+   "lo": 497354.0917923702,
+   "hi": 3023206.609755186
+  },
+  {
+   "article": "Clint_Eastwood_filmography",
+   "method": "prior",
+   "forecast": 256097,
+   "guarded": true,
+   "naive": 643320,
+   "lo": 77193.17443562364,
+   "hi": 469224.8822981183
+  },
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 417508,
+   "guarded": true,
+   "naive": 597796,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Scott_Eastwood",
+   "method": "prior",
+   "forecast": 178838,
+   "guarded": true,
+   "naive": 350912,
+   "lo": 91824.40684234859,
+   "hi": 414516.54659672
+  },
+  {
+   "article": "Sondra_Locke",
+   "method": "prior",
+   "forecast": 139254,
+   "guarded": true,
+   "naive": 349810,
+   "lo": 41974.35856078703,
+   "hi": 255144.4943056407
+  },
+  {
+   "article": "Personal_life_of_Clint_Eastwood",
+   "method": "prior",
+   "forecast": 114012,
+   "guarded": true,
+   "naive": 286401,
+   "lo": 34365.79361987355,
+   "hi": 208895.22401769477
+  },
+  {
+   "article": "Francesca_Eastwood",
+   "method": "prior",
+   "forecast": 116448,
+   "guarded": true,
+   "naive": 228492,
+   "lo": 59790.324549237164,
+   "hi": 269907.31227480894
+  },
+  {
+   "article": "Frances_Fisher",
+   "method": "prior",
+   "forecast": 115105,
+   "guarded": true,
+   "naive": 225857,
+   "lo": 59100.81460933888,
+   "hi": 266794.70540960523
+  },
+  {
+   "article": "Kyle_Eastwood",
+   "method": "prior",
+   "forecast": 81134,
+   "guarded": true,
+   "naive": 203809,
+   "lo": 24455.424498772027,
+   "hi": 148654.25299430641
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 128370,
+   "guarded": true,
+   "naive": 201305,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Alison_Eastwood",
+   "method": "prior",
+   "forecast": 75230,
+   "guarded": true,
+   "naive": 188980,
+   "lo": 22676.06495188111,
+   "hi": 137838.2737311111
+  },
+  {
+   "article": "Dina_Eastwood",
+   "method": "prior",
+   "forecast": 69092,
+   "guarded": true,
+   "naive": 173560,
+   "lo": 20825.790205569298,
+   "hi": 126591.23075866041
+  },
+  {
+   "article": "Carmel-by-the-Sea,_California",
+   "method": "prior",
+   "forecast": 60653,
+   "guarded": true,
+   "naive": 152361,
+   "lo": 18282.082400960728,
+   "hi": 111129.09950230617
+  },
+  {
+   "article": "HTTP",
+   "method": "prior",
+   "forecast": 61070,
+   "guarded": true,
+   "naive": 119830,
+   "lo": 31356.3476652797,
+   "hi": 141549.78393068622
+  },
+  {
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "method": "prior",
+   "forecast": 78817,
+   "guarded": true,
+   "naive": 117022,
+   "lo": 51625.191735879984,
+   "hi": 138596.58938570684
+  },
+  {
+   "article": "The_Legend_of_Zelda_(film)",
+   "method": "prior",
+   "forecast": 47167,
+   "guarded": true,
+   "naive": 115088,
+   "lo": 32263.18675937714,
+   "hi": 67288.3342758404
+  },
+  {
+   "article": "Juror_No._2",
+   "method": "prior",
+   "forecast": 58321,
+   "guarded": true,
+   "naive": 114437,
+   "lo": 29945.141932501152,
+   "hi": 135179.27583807008
+  },
+  {
+   "article": "Dina_Ruiz",
+   "method": "prior",
+   "forecast": 44359,
+   "guarded": true,
+   "naive": 111431,
+   "lo": 13370.814867462504,
+   "hi": 81275.56715065849
+  },
+  {
+   "article": "Unforgiven",
+   "method": "prior",
+   "forecast": 55468,
+   "guarded": true,
+   "naive": 108838,
+   "lo": 28480.031437817845,
+   "hi": 128565.42922012873
+  },
+  {
+   "article": "Werwulf",
+   "method": "prior",
+   "forecast": 72880,
+   "guarded": true,
+   "naive": 108208,
+   "lo": 47736.82510430604,
+   "hi": 128157.60920381268
+  },
+  {
+   "article": "Avengers:_Secret_Wars",
+   "method": "formula",
+   "forecast": 89403,
+   "guarded": true,
+   "naive": 104632,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Nick_Cannon",
+   "method": "formula",
+   "forecast": 105256,
+   "guarded": true,
+   "naive": 102733,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "2027_PDC_World_Darts_Championship",
+   "method": "formula",
+   "forecast": 104677,
+   "guarded": true,
+   "naive": 98623,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Gran_Torino",
+   "method": "prior",
+   "forecast": 47370,
+   "guarded": true,
+   "naive": 92948,
+   "lo": 24322.03791030975,
+   "hi": 109795.28763072204
+  }
+ ]
+}
