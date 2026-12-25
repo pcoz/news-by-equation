@@ -1,0 +1,208 @@
+{
+ "issued_by_run": "20261224",
+ "provenance": {
+  "run_date": "20261224",
+  "generator": "nbe.run",
+  "prior_events": 4616
+ },
+ "forecasts": [
+  {
+   "article": "Clint_Eastwood",
+   "method": "prior",
+   "forecast": 294102,
+   "guarded": true,
+   "naive": 892220,
+   "lo": 237028.6883320282,
+   "hi": 376838.46447772894
+  },
+  {
+   "article": "King_(2026_film)",
+   "method": "prior",
+   "forecast": 260079,
+   "guarded": true,
+   "naive": 536651,
+   "lo": 144905.5971366739,
+   "hi": 578024.7352908629
+  },
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 322580,
+   "guarded": true,
+   "naive": 501149,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "method": "prior",
+   "forecast": 139376,
+   "guarded": true,
+   "naive": 207045,
+   "lo": 108213.85196374622,
+   "hi": 181164.375
+  },
+  {
+   "article": "Clint_Eastwood_filmography",
+   "method": "prior",
+   "forecast": 62017,
+   "guarded": true,
+   "naive": 188140,
+   "lo": 49981.59357870008,
+   "hi": 79462.90007715578
+  },
+  {
+   "article": "Werwulf",
+   "method": "prior",
+   "forecast": 120750,
+   "guarded": true,
+   "naive": 179375,
+   "lo": 93751.88821752266,
+   "hi": 156953.125
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 109609,
+   "guarded": true,
+   "naive": 166360,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Sondra_Locke",
+   "method": "prior",
+   "forecast": 47765,
+   "guarded": true,
+   "naive": 144904,
+   "lo": 38495.44400939702,
+   "hi": 61201.722508664716
+  },
+  {
+   "article": "Scott_Eastwood",
+   "method": "prior",
+   "forecast": 53224,
+   "guarded": true,
+   "naive": 129984,
+   "lo": 36427.82991408748,
+   "hi": 75989.18707538136
+  },
+  {
+   "article": "Cédric_Doumbé",
+   "method": "prior",
+   "forecast": 55680,
+   "guarded": true,
+   "naive": 111704,
+   "lo": 40208.0798954277,
+   "hi": 77298.40471977639
+  },
+  {
+   "article": "Personal_life_of_Clint_Eastwood",
+   "method": "prior",
+   "forecast": 33084,
+   "guarded": true,
+   "naive": 100368,
+   "lo": 26663.93422083007,
+   "hi": 42391.47632052711
+  },
+  {
+   "article": "Elizabeth_Debicki",
+   "method": "prior",
+   "forecast": 66125,
+   "guarded": true,
+   "naive": 98230,
+   "lo": 51340.75528700906,
+   "hi": 85951.25
+  },
+  {
+   "article": "International_Space_Station",
+   "method": "prior",
+   "forecast": 49084,
+   "guarded": true,
+   "naive": 96676,
+   "lo": 25334.545084109588,
+   "hi": 114045.70172998238
+  },
+  {
+   "article": "Nick_Cannon",
+   "method": "formula",
+   "forecast": 102734,
+   "guarded": true,
+   "naive": 93515,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Frances_Fisher",
+   "method": "prior",
+   "forecast": 36688,
+   "guarded": true,
+   "naive": 89600,
+   "lo": 25110.271728076055,
+   "hi": 52380.53269597927
+  },
+  {
+   "article": "Signal_for_Help",
+   "method": "prior",
+   "forecast": 57146,
+   "guarded": true,
+   "naive": 84891,
+   "lo": 44369.01208459214,
+   "hi": 74279.625
+  },
+  {
+   "article": "Avengers:_Secret_Wars",
+   "method": "formula",
+   "forecast": 72878,
+   "guarded": true,
+   "naive": 83683,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Francesca_Eastwood",
+   "method": "prior",
+   "forecast": 32770,
+   "guarded": true,
+   "naive": 80032,
+   "lo": 22428.853425685076,
+   "hi": 46787.04009737291
+  },
+  {
+   "article": "Catherine_O'Hara",
+   "method": "prior",
+   "forecast": 49316,
+   "guarded": true,
+   "naive": 73124,
+   "lo": 32272.30045149167,
+   "hi": 86595.09889864732
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 63590,
+   "guarded": true,
+   "naive": 72489,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Home_Alone",
+   "method": "prior",
+   "forecast": 47887,
+   "guarded": true,
+   "naive": 71005,
+   "lo": 31337.108111675592,
+   "hi": 84085.73104997611
+  },
+  {
+   "article": "Mariah_Carey",
+   "method": "formula",
+   "forecast": 67079,
+   "guarded": true,
+   "naive": 69669,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
