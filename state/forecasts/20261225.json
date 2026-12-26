@@ -1,0 +1,199 @@
+{
+ "issued_by_run": "20261225",
+ "provenance": {
+  "run_date": "20261225",
+  "generator": "nbe.run",
+  "prior_events": 4620
+ },
+ "forecasts": [
+  {
+   "article": "King_(2026_film)",
+   "method": "prior",
+   "forecast": 307997,
+   "guarded": true,
+   "naive": 617898,
+   "lo": 222413.63023011695,
+   "hi": 427581.1938653977
+  },
+  {
+   "article": "Harry_Potter_(TV_series)",
+   "method": "prior",
+   "forecast": 216155,
+   "guarded": true,
+   "naive": 446017,
+   "lo": 120432.7574496421,
+   "hi": 480403.20126157365
+  },
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 270455,
+   "guarded": true,
+   "naive": 432678,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Saturday_night_special",
+   "method": "prior",
+   "forecast": 141666,
+   "guarded": true,
+   "naive": 345976,
+   "lo": 96959.27869858082,
+   "hi": 202259.0087056264
+  },
+  {
+   "article": "Werwulf",
+   "method": "formula",
+   "forecast": 472788,
+   "guarded": true,
+   "naive": 333235,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Cédric_Doumbé",
+   "method": "formula",
+   "forecast": 830382,
+   "guarded": true,
+   "naive": 308034,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "method": "formula",
+   "forecast": 192287,
+   "guarded": true,
+   "naive": 177509,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "George_Michael",
+   "method": "prior",
+   "forecast": 108326,
+   "guarded": true,
+   "naive": 160512,
+   "lo": 70853.18555190704,
+   "hi": 190132.92628222163
+  },
+  {
+   "article": "Jake_Paul",
+   "method": "prior",
+   "forecast": 102669,
+   "guarded": true,
+   "naive": 152434,
+   "lo": 79686.83576070656,
+   "hi": 133522.50991626267
+  },
+  {
+   "article": "It's_a_Wonderful_Life",
+   "method": "prior",
+   "forecast": 99056,
+   "guarded": true,
+   "naive": 146777,
+   "lo": 64790.283690641576,
+   "hi": 173863.2658052086
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 92845,
+   "guarded": true,
+   "naive": 143608,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "That's_Not_Me_(The_Beach_Boys_song)",
+   "method": "prior",
+   "forecast": 49327,
+   "guarded": true,
+   "naive": 124102,
+   "lo": 14244.184373428694,
+   "hi": 89740.12347142266
+  },
+  {
+   "article": "National_Payments_Corporation_of_India",
+   "method": "formula",
+   "forecast": 195548,
+   "guarded": true,
+   "naive": 117177,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Bel_Powley",
+   "method": "prior",
+   "forecast": 55456,
+   "guarded": true,
+   "naive": 109227,
+   "lo": 28623.612436406533,
+   "hi": 128851.73013840854
+  },
+  {
+   "article": "A_Christmas_Story",
+   "method": "prior",
+   "forecast": 72859,
+   "guarded": true,
+   "naive": 108175,
+   "lo": 56549.87377103816,
+   "hi": 94754.43477302777
+  },
+  {
+   "article": "Christmas",
+   "method": "prior",
+   "forecast": 72400,
+   "guarded": true,
+   "naive": 107493,
+   "lo": 56193.349491751374,
+   "hi": 94157.04605553107
+  },
+  {
+   "article": "Ah_Meng",
+   "method": "prior",
+   "forecast": 72063,
+   "guarded": true,
+   "naive": 106780,
+   "lo": 47134.81330512756,
+   "hi": 126485.2090087696
+  },
+  {
+   "article": "James_Stewart",
+   "method": "prior",
+   "forecast": 69648,
+   "guarded": true,
+   "naive": 103407,
+   "lo": 54057.34039326779,
+   "hi": 90577.96936976642
+  },
+  {
+   "article": "Home_Alone",
+   "method": "prior",
+   "forecast": 68476,
+   "guarded": true,
+   "naive": 101667,
+   "lo": 53147.73299450092,
+   "hi": 89053.83979726752
+  },
+  {
+   "article": "Catherine_O'Hara",
+   "method": "prior",
+   "forecast": 66381,
+   "guarded": true,
+   "naive": 98557,
+   "lo": 51521.940459923346,
+   "hi": 86329.67717055972
+  },
+  {
+   "article": "Clint_Eastwood_filmography",
+   "method": "formula",
+   "forecast": 309272,
+   "guarded": false,
+   "naive": 96354,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
