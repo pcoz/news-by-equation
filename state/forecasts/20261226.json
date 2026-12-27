@@ -1,0 +1,199 @@
+{
+ "issued_by_run": "20261226",
+ "provenance": {
+  "run_date": "20261226",
+  "generator": "nbe.run",
+  "prior_events": 4639
+ },
+ "forecasts": [
+  {
+   "article": "King_(2026_film)",
+   "method": "formula",
+   "forecast": 578841,
+   "guarded": true,
+   "naive": 539928,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Harry_Potter_(TV_series)",
+   "method": "prior",
+   "forecast": 266631,
+   "guarded": true,
+   "naive": 534810,
+   "lo": 192432.28360694597,
+   "hi": 369852.79724866763
+  },
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 271532,
+   "guarded": true,
+   "naive": 438750,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Werwulf",
+   "method": "formula",
+   "forecast": 466243,
+   "guarded": true,
+   "naive": 423713,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "method": "formula",
+   "forecast": 190394,
+   "guarded": true,
+   "naive": 186628,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Bel_Powley",
+   "method": "prior",
+   "forecast": 67566,
+   "guarded": true,
+   "naive": 164862,
+   "lo": 46207.085558452905,
+   "hi": 96425.71763891952
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 117826,
+   "guarded": true,
+   "naive": 160919,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Boxing_Day",
+   "method": "prior",
+   "forecast": 77587,
+   "guarded": true,
+   "naive": 159207,
+   "lo": 43215.57687585299,
+   "hi": 171752.43864888488
+  },
+  {
+   "article": "Aakasamlo_Oka_Tara",
+   "method": "prior",
+   "forecast": 69567,
+   "guarded": true,
+   "naive": 139537,
+   "lo": 50207.40741134687,
+   "hi": 96498.10169908441
+  },
+  {
+   "article": "Arabella_Stanton",
+   "method": "prior",
+   "forecast": 68314,
+   "guarded": true,
+   "naive": 137024,
+   "lo": 49303.19408567185,
+   "hi": 94760.21332847446
+  },
+  {
+   "article": "John_Lithgow",
+   "method": "prior",
+   "forecast": 62057,
+   "guarded": true,
+   "naive": 124475,
+   "lo": 44787.884486031675,
+   "hi": 86081.83642326789
+  },
+  {
+   "article": "Zakk_Wylde",
+   "method": "prior",
+   "forecast": 62337,
+   "guarded": true,
+   "naive": 123245,
+   "lo": 32344.269450624954,
+   "hi": 145192.8969135538
+  },
+  {
+   "article": "Ah_Meng",
+   "method": "prior",
+   "forecast": 82149,
+   "guarded": true,
+   "naive": 121993,
+   "lo": 63790.62608636785,
+   "hi": 106801.00041317761
+  },
+  {
+   "article": "Dominic_McLaughlin",
+   "method": "prior",
+   "forecast": 80016,
+   "guarded": true,
+   "naive": 118825,
+   "lo": 62134.066255544654,
+   "hi": 104027.51694028205
+  },
+  {
+   "article": "National_Payments_Corporation_of_India",
+   "method": "formula",
+   "forecast": 168089,
+   "guarded": true,
+   "naive": 117303,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Janet_McTeer",
+   "method": "prior",
+   "forecast": 56891,
+   "guarded": true,
+   "naive": 114112,
+   "lo": 41059.12893729701,
+   "hi": 78915.2080171275
+  },
+  {
+   "article": "Nick_Frost",
+   "method": "prior",
+   "forecast": 56100,
+   "guarded": true,
+   "naive": 112525,
+   "lo": 40488.10364965426,
+   "hi": 77817.7035029381
+  },
+  {
+   "article": "Paapa_Essiedu",
+   "method": "prior",
+   "forecast": 55795,
+   "guarded": true,
+   "naive": 111913,
+   "lo": 40267.897300544384,
+   "hi": 77394.46924793877
+  },
+  {
+   "article": "Jumanji:_Open_World",
+   "method": "prior",
+   "forecast": 68790,
+   "guarded": true,
+   "naive": 102155,
+   "lo": 53417.256792216824,
+   "hi": 89433.46091339797
+  },
+  {
+   "article": "USS_Hershel_\"Woody\"_Williams",
+   "method": "prior",
+   "forecast": 40393,
+   "guarded": true,
+   "naive": 101469,
+   "lo": 11822.76058520904,
+   "hi": 75280.75945188424
+  },
+  {
+   "article": "George_Michael",
+   "method": "prior",
+   "forecast": 64177,
+   "guarded": true,
+   "naive": 95304,
+   "lo": 49834.84157726428,
+   "hi": 83435.62780960774
+  }
+ ]
+}

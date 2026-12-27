@@ -1,28 +1,5 @@
 [
  {
-  "date": "20261110",
-  "timings": {
-   "fetch": 92.89,
-   "verify": 0.06,
-   "prior": 1.47,
-   "tnn+ppf": 4.3,
-   "score": 0.0,
-   "holant+nrf": 21.23,
-   "nrf-counters": 0.13,
-   "petra": 5.95,
-   "lfc-claims": 0.02,
-   "total": 126.05,
-   "story": 0.0
-  },
-  "warnings": [],
-  "stories": 24,
-  "fetch": {
-   "requests": 547,
-   "cache_hits": 997,
-   "errors": 0
-  }
- },
- {
   "date": "20261111",
   "timings": {
    "fetch": 103.3,
@@ -790,6 +767,34 @@
   "fetch": {
    "requests": 479,
    "cache_hits": 1052,
+   "errors": 0
+  }
+ },
+ {
+  "date": "20261226",
+  "timings": {
+   "fetch": 109.33,
+   "verify": 0.1,
+   "prior": 0.71,
+   "tnn+ppf": 7.14,
+   "score": 0.09,
+   "holant+nrf": 7.86,
+   "nrf-counters": 0.17,
+   "petra": 8.51,
+   "lfc-claims": 0.02,
+   "total": 133.94,
+   "story": 0.0
+  },
+  "warnings": [
+   {
+    "stage": "tnn",
+    "error": "Irandu_Vaanam: only 7 days of history"
+   }
+  ],
+  "stories": 24,
+  "fetch": {
+   "requests": 467,
+   "cache_hits": 1108,
    "errors": 0
   }
  }
