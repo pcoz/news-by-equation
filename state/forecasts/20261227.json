@@ -1,0 +1,199 @@
+{
+ "issued_by_run": "20261227",
+ "provenance": {
+  "run_date": "20261227",
+  "generator": "nbe.run",
+  "prior_events": 4644
+ },
+ "forecasts": [
+  {
+   "article": "King_(2026_film)",
+   "method": "formula",
+   "forecast": 539915,
+   "guarded": true,
+   "naive": 461954,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 284724,
+   "guarded": true,
+   "naive": 438901,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Harry_Potter_(TV_series)",
+   "method": "formula",
+   "forecast": 458623,
+   "guarded": true,
+   "naive": 382687,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Werwulf",
+   "method": "formula",
+   "forecast": 370332,
+   "guarded": true,
+   "naive": 320848,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Clint_Eastwood",
+   "method": "formula",
+   "forecast": 162496,
+   "guarded": true,
+   "naive": 200954,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "method": "formula",
+   "forecast": 189182,
+   "guarded": true,
+   "naive": 185452,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 138178,
+   "guarded": true,
+   "naive": 177691,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Aakasamlo_Oka_Tara",
+   "method": "formula",
+   "forecast": 154537,
+   "guarded": true,
+   "naive": 160797,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Bel_Powley",
+   "method": "formula",
+   "forecast": 151730,
+   "guarded": true,
+   "naive": 138593,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dominic_McLaughlin",
+   "method": "prior",
+   "forecast": 64624,
+   "guarded": true,
+   "naive": 129529,
+   "lo": 46624.224564696466,
+   "hi": 89574.0667023404
+  },
+  {
+   "article": "Beau_Greaves",
+   "method": "prior",
+   "forecast": 61551,
+   "guarded": true,
+   "naive": 125964,
+   "lo": 34251.81434599156,
+   "hi": 135675.3416208639
+  },
+  {
+   "article": "Arabella_Stanton",
+   "method": "formula",
+   "forecast": 124197,
+   "guarded": true,
+   "naive": 111374,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Jumanji:_Open_World",
+   "method": "formula",
+   "forecast": 116407,
+   "guarded": true,
+   "naive": 106093,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Ah_Meng",
+   "method": "formula",
+   "forecast": 66264,
+   "guarded": false,
+   "naive": 104977,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Elizabeth_Debicki",
+   "method": "formula",
+   "forecast": 93777,
+   "guarded": true,
+   "naive": 99688,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Paapa_Essiedu",
+   "method": "formula",
+   "forecast": 104221,
+   "guarded": true,
+   "naive": 96487,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "John_Lithgow",
+   "method": "formula",
+   "forecast": 109584,
+   "guarded": true,
+   "naive": 94808,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 59773,
+   "guarded": false,
+   "naive": 92522,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Bigg_Boss_Kannada_season_13",
+   "method": "prior",
+   "forecast": 44584,
+   "guarded": true,
+   "naive": 91240,
+   "lo": 24809.751523675575,
+   "hi": 98274.25430668781
+  },
+  {
+   "article": "Lox_Pratt",
+   "method": "formula",
+   "forecast": 88137,
+   "guarded": true,
+   "naive": 83184,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Janet_McTeer",
+   "method": "formula",
+   "forecast": 97402,
+   "guarded": true,
+   "naive": 80737,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
