@@ -166,7 +166,8 @@ def _info(a, s, g, R):
         n = R.get("hist_len", {}).get(a)
         if not n:
             return None
-        return f"new page: {n} day{'' if n == 1 else 's'} of views, too new to model"
+        # three short facts, so a cluster link can take the place of the last one
+        return f"new page · {n} day{'' if n == 1 else 's'} of views · too new to model"
     cp = s.get("cp")
     if s["fresh"] and cp:
         txt = f"fresh spike · {_x(cp['multiple'])} · {cp['z']:.0f}σ"
