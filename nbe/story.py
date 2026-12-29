@@ -140,10 +140,13 @@ def build_graph(R):
             c = next(c for c in net["clusters"] if c.get("id") == cl_of[a])
             names = _via_names([t for t in c["ties"] if a in t["pair"]])
             if names:
+                # the link is an extra: trim trailing details to fit it, but never the
+                # story's own first fact; if that alone leaves no room, leave the link out
                 parts = info.split(" · ")
-                while parts and len(" · ".join(parts) + f" · via {names[0]}") > 60:
+                while len(parts) > 1 and len(" · ".join(parts) + f" · via {names[0]}") > 60:
                     parts.pop()
-                info = " · ".join(parts + [f"via {names[0]}"])
+                if len(" · ".join(parts) + f" · via {names[0]}") <= 60:
+                    info = " · ".join(parts + [f"via {names[0]}"])
         if info:
             node["info"] = info
         g = gate.get(a)
