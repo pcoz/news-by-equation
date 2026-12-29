@@ -1,33 +1,5 @@
 [
  {
-  "date": "20261112",
-  "timings": {
-   "fetch": 76.48,
-   "verify": 0.07,
-   "prior": 0.49,
-   "tnn+ppf": 5.32,
-   "score": 0.09,
-   "holant+nrf": 8.12,
-   "nrf-counters": 0.14,
-   "petra": 7.0,
-   "lfc-claims": 0.02,
-   "total": 97.73,
-   "story": 0.0
-  },
-  "warnings": [
-   {
-    "stage": "tnn",
-    "error": "Alice_Huang_(executive): only 4 days of history"
-   }
-  ],
-  "stories": 24,
-  "fetch": {
-   "requests": 457,
-   "cache_hits": 1072,
-   "errors": 0
-  }
- },
- {
   "date": "20261113",
   "timings": {
    "fetch": 114.56,
@@ -800,6 +772,38 @@
   "fetch": {
    "requests": 445,
    "cache_hits": 1184,
+   "errors": 0
+  }
+ },
+ {
+  "date": "20261228",
+  "timings": {
+   "fetch": 73.22,
+   "verify": 0.07,
+   "prior": 0.27,
+   "tnn+ppf": 7.95,
+   "score": 0.08,
+   "holant+nrf": 16.54,
+   "nrf-counters": 0.12,
+   "petra": 6.84,
+   "lfc-claims": 0.02,
+   "total": 105.12,
+   "story": 0.0
+  },
+  "warnings": [
+   {
+    "stage": "tnn",
+    "error": "2026_United_States_attack_on_Cuba: only 1 days of history"
+   },
+   {
+    "stage": "tnn",
+    "error": "Irandu_Vaanam: only 9 days of history"
+   }
+  ],
+  "stories": 24,
+  "fetch": {
+   "requests": 469,
+   "cache_hits": 1089,
    "errors": 0
   }
  }
