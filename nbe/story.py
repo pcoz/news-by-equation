@@ -133,7 +133,7 @@ def build_graph(R):
         node = {"id": a, "label": _n(a, 22), "views": int(R["views_today"].get(a, 0))}
         if a in cl_of:
             node["cluster"] = cl_of[a]
-        if hist:
+        if len(hist) >= 2:         # a page with one day of views has no curve to draw
             node["curve"] = hist
         info = _info(a, an.get(a), gate.get(a), R)
         if a in cl_of and info:
@@ -161,7 +161,9 @@ def _info(a, s, g, R):
         return "refused: " + _plain_reason(g)[0]
     if not s:
         n = R.get("hist_len", {}).get(a)
-        return f"new page: {n} days of views, too new to model" if n else None
+        if not n:
+            return None
+        return f"new page: {n} day{'' if n == 1 else 's'} of views, too new to model"
     cp = s.get("cp")
     if s["fresh"] and cp:
         txt = f"fresh spike · {_x(cp['multiple'])} · {cp['z']:.0f}σ"

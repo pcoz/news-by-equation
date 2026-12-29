@@ -27,3 +27,20 @@ def test_validator_rejects_bad_events_and_long_lines():
     assert any("chars" in e for e in errors)
     assert any("unknown node" in e for e in errors)
     assert any("unknown kind" in e for e in errors)
+
+
+def test_page_with_one_day_of_views_gets_no_curve():
+    """A page created on the day analysed has a single day of views: not a curve."""
+    import sys
+    sys.path.insert(0, str(ROOT))
+    from nbe.story import build_graph
+
+    R = {"stories": ["New", "Old"], "views_today": {"New": 239004, "Old": 50000},
+         "hist_len": {"New": 1, "Old": 3}, "hist_tail": {"New": [239004], "Old": [10, 20, 50000]}}
+    nodes = {n["id"]: n for n in build_graph(R)["nodes"]}
+    assert "curve" not in nodes["New"]
+    assert nodes["New"]["info"] == "new page: 1 day of views, too new to model"
+    assert nodes["Old"]["curve"] == [10, 20, 50000]
+    doc = {"generated": "x", "date": "2026-12-28", "graph": build_graph(R),
+           "sessions": [{"title": "t", "lines": [["out", "x"]]}]}
+    assert validate(doc)[0] == []
