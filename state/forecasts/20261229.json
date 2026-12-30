@@ -1,0 +1,199 @@
+{
+ "issued_by_run": "20261229",
+ "provenance": {
+  "run_date": "20261229",
+  "generator": "nbe.run",
+  "prior_events": 4647
+ },
+ "forecasts": [
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 253193,
+   "guarded": true,
+   "naive": 332375,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "National_Payments_Corporation_of_India",
+   "method": "prior",
+   "forecast": 158448,
+   "guarded": true,
+   "naive": 324263,
+   "lo": 88172.78012189404,
+   "hi": 349262.4345051459
+  },
+  {
+   "article": "King_(2026_film)",
+   "method": "formula",
+   "forecast": 235560,
+   "guarded": true,
+   "naive": 310490,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Werwulf",
+   "method": "formula",
+   "forecast": 305093,
+   "guarded": false,
+   "naive": 205728,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Harry_Potter_(TV_series)",
+   "method": "formula",
+   "forecast": 33412,
+   "guarded": true,
+   "naive": 205443,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Cuba",
+   "method": "prior",
+   "forecast": 88331,
+   "guarded": true,
+   "naive": 177047,
+   "lo": 63728.42441851489,
+   "hi": 122434.511093649
+  },
+  {
+   "article": "Clint_Eastwood",
+   "method": "formula",
+   "forecast": 139281,
+   "guarded": true,
+   "naive": 164781,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Jarman_Impey",
+   "method": "prior",
+   "forecast": 51414,
+   "guarded": true,
+   "naive": 156184,
+   "lo": 41377.10447761194,
+   "hi": 65965.94868529019
+  },
+  {
+   "article": "Fidel_Castro",
+   "method": "prior",
+   "forecast": 73831,
+   "guarded": true,
+   "naive": 147983,
+   "lo": 53266.77905146706,
+   "hi": 102335.68631590177
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 136125,
+   "guarded": true,
+   "naive": 138308,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Aakasamlo_Oka_Tara",
+   "method": "formula",
+   "forecast": 139522,
+   "guarded": true,
+   "naive": 118864,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "method": "formula",
+   "forecast": 55489,
+   "guarded": true,
+   "naive": 116880,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Raúl_Castro",
+   "method": "prior",
+   "forecast": 51632,
+   "guarded": true,
+   "naive": 103489,
+   "lo": 37251.074091329916,
+   "hi": 71566.44912690212
+  },
+  {
+   "article": "Eve_Brenner",
+   "method": "prior",
+   "forecast": 38558,
+   "guarded": true,
+   "naive": 94081,
+   "lo": 26368.773983239364,
+   "hi": 55026.79781385151
+  },
+  {
+   "article": "Miguel_Díaz-Canel",
+   "method": "prior",
+   "forecast": 44626,
+   "guarded": true,
+   "naive": 89447,
+   "lo": 32196.62789520806,
+   "hi": 61855.88975692117
+  },
+  {
+   "article": "Marco_Rubio",
+   "method": "prior",
+   "forecast": 38118,
+   "guarded": true,
+   "naive": 76402,
+   "lo": 27501.05385814713,
+   "hi": 52834.79254987077
+  },
+  {
+   "article": "Dominic_McLaughlin",
+   "method": "formula",
+   "forecast": 105819,
+   "guarded": true,
+   "naive": 75679,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Mazzy_Star",
+   "method": "prior",
+   "forecast": 37296,
+   "guarded": true,
+   "naive": 73737,
+   "lo": 19351.449523150895,
+   "hi": 86868.34062002285
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 62146,
+   "guarded": true,
+   "naive": 73181,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Jumanji:_Open_World",
+   "method": "formula",
+   "forecast": 91002,
+   "guarded": true,
+   "naive": 72490,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Beau_Greaves",
+   "method": "formula",
+   "forecast": 89486,
+   "guarded": false,
+   "naive": 72354,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
