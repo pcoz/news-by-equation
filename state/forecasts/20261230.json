@@ -1,0 +1,181 @@
+{
+ "issued_by_run": "20261230",
+ "provenance": {
+  "run_date": "20261230",
+  "generator": "nbe.run",
+  "prior_events": 4647
+ },
+ "forecasts": [
+  {
+   "article": "Avengers:_Doomsday",
+   "method": "formula",
+   "forecast": 239517,
+   "guarded": true,
+   "naive": 314008,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "King_(2026_film)",
+   "method": "formula",
+   "forecast": 212582,
+   "guarded": true,
+   "naive": 270276,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "National_Payments_Corporation_of_India",
+   "method": "prior",
+   "forecast": 117996,
+   "guarded": true,
+   "naive": 236507,
+   "lo": 85131.17123673206,
+   "hi": 163553.28763111288
+  },
+  {
+   "article": "Werwulf",
+   "method": "formula",
+   "forecast": 189689,
+   "guarded": true,
+   "naive": 208736,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Diógenes_(footballer,_born_2001)",
+   "method": "prior",
+   "forecast": 51556,
+   "guarded": true,
+   "naive": 156615,
+   "lo": 41491.28731343283,
+   "hi": 66147.98605072686
+  },
+  {
+   "article": "Harry_Potter_(TV_series)",
+   "method": "formula",
+   "forecast": 120548,
+   "guarded": true,
+   "naive": 155740,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 132252,
+   "guarded": true,
+   "naive": 135431,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Clint_Eastwood",
+   "method": "formula",
+   "forecast": 125797,
+   "guarded": true,
+   "naive": 114666,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Alexandr_Wang",
+   "method": "prior",
+   "forecast": 73526,
+   "guarded": true,
+   "naive": 109188,
+   "lo": 57094.840532803784,
+   "hi": 95539.5
+  },
+  {
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "method": "formula",
+   "forecast": 60310,
+   "guarded": true,
+   "naive": 101866,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Fidel_Castro",
+   "method": "formula",
+   "forecast": 122058,
+   "guarded": true,
+   "naive": 96051,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Cuba",
+   "method": "formula",
+   "forecast": 50506,
+   "guarded": true,
+   "naive": 86180,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Jumanji:_Open_World",
+   "method": "formula",
+   "forecast": 41291,
+   "guarded": true,
+   "naive": 65723,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 59196,
+   "guarded": true,
+   "naive": 64567,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Michael_A._Hess",
+   "method": "prior",
+   "forecast": 42663,
+   "guarded": true,
+   "naive": 63356,
+   "lo": 33129.10500051578,
+   "hi": 55436.5
+  },
+  {
+   "article": "Philomena_Lee",
+   "method": "prior",
+   "forecast": 31579,
+   "guarded": true,
+   "naive": 63296,
+   "lo": 22783.522748164716,
+   "hi": 43771.51159965211
+  },
+  {
+   "article": "Mazzy_Star",
+   "method": "prior",
+   "forecast": 25082,
+   "guarded": true,
+   "naive": 61199,
+   "lo": 17152.693944582497,
+   "hi": 35794.52811311422
+  },
+  {
+   "article": "Draymond_Green",
+   "method": "prior",
+   "forecast": 25057,
+   "guarded": true,
+   "naive": 61140,
+   "lo": 17136.157580545005,
+   "hi": 35760.01975254176
+  },
+  {
+   "article": "The_Hunger_Games:_Sunrise_on_the_Reaping",
+   "method": "formula",
+   "forecast": 30972,
+   "guarded": false,
+   "naive": 58037,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
