@@ -1,0 +1,199 @@
+{
+ "issued_by_run": "20261231",
+ "provenance": {
+  "run_date": "20261231",
+  "generator": "nbe.run",
+  "prior_events": 4660
+ },
+ "forecasts": [
+  {
+   "article": "King_(2026_film)",
+   "method": "formula",
+   "forecast": 176421,
+   "guarded": true,
+   "naive": 220669,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Werwulf",
+   "method": "formula",
+   "forecast": 181143,
+   "guarded": true,
+   "naive": 184047,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Harry_Potter_(TV_series)",
+   "method": "formula",
+   "forecast": 100263,
+   "guarded": true,
+   "naive": 125013,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 124063,
+   "guarded": true,
+   "naive": 115905,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Mary_Bell",
+   "method": "prior",
+   "forecast": 49961,
+   "guarded": true,
+   "naive": 98033,
+   "lo": 25802.676862527715,
+   "hi": 115801.96919032764
+  },
+  {
+   "article": "New_Year's_Eve",
+   "method": "prior",
+   "forecast": 45993,
+   "guarded": true,
+   "naive": 92074,
+   "lo": 33142.22183889216,
+   "hi": 63714.57885275989
+  },
+  {
+   "article": "National_Payments_Corporation_of_India",
+   "method": "formula",
+   "forecast": 216889,
+   "guarded": false,
+   "naive": 89898,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Peter_Walker_(actor)",
+   "method": "prior",
+   "forecast": 35149,
+   "guarded": true,
+   "naive": 88159,
+   "lo": 10731.579446492022,
+   "hi": 65958.21160040854
+  },
+  {
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "method": "formula",
+   "forecast": 53137,
+   "guarded": true,
+   "naive": 87836,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Clint_Eastwood",
+   "method": "formula",
+   "forecast": 112265,
+   "guarded": true,
+   "naive": 87156,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Linford_Christie",
+   "method": "prior",
+   "forecast": 33675,
+   "guarded": true,
+   "naive": 84460,
+   "lo": 10281.300832027544,
+   "hi": 63190.71849465745
+  },
+  {
+   "article": "Auld_Lang_Syne",
+   "method": "prior",
+   "forecast": 35917,
+   "guarded": true,
+   "naive": 73504,
+   "lo": 19847.426002996504,
+   "hi": 79671.69602825036
+  },
+  {
+   "article": "Jumanji:_Open_World",
+   "method": "formula",
+   "forecast": 67294,
+   "guarded": true,
+   "naive": 70691,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Aakasamlo_Oka_Tara",
+   "method": "formula",
+   "forecast": 45037,
+   "guarded": true,
+   "naive": 70217,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Devon_Dampier",
+   "method": "prior",
+   "forecast": 31442,
+   "guarded": true,
+   "naive": 61695,
+   "lo": 16238.370232815963,
+   "hi": 72877.52582494939
+  },
+  {
+   "article": "Steps_(pop_group)",
+   "method": "prior",
+   "forecast": 30838,
+   "guarded": true,
+   "naive": 60509,
+   "lo": 15926.21029933481,
+   "hi": 71476.5574218634
+  },
+  {
+   "article": "Twelve_Grapes",
+   "method": "formula",
+   "forecast": 65216,
+   "guarded": false,
+   "naive": 56750,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Diógenes_(footballer,_born_2001)",
+   "method": "formula",
+   "forecast": 106636,
+   "guarded": false,
+   "naive": 56657,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "James_Pearce_Jr.",
+   "method": "prior",
+   "forecast": 22522,
+   "guarded": true,
+   "naive": 56488,
+   "lo": 6876.274229215864,
+   "hi": 42262.814424890006
+  },
+  {
+   "article": "Morgan_Scalley",
+   "method": "prior",
+   "forecast": 27598,
+   "guarded": true,
+   "naive": 54153,
+   "lo": 14253.285731707316,
+   "hi": 63968.50078610073
+  },
+  {
+   "article": "Killing_of_JonBenét_Ramsey",
+   "method": "formula",
+   "forecast": 54565,
+   "guarded": true,
+   "naive": 53271,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
