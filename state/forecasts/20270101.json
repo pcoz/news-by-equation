@@ -1,0 +1,208 @@
+{
+ "issued_by_run": "20270101",
+ "provenance": {
+  "run_date": "20270101",
+  "generator": "nbe.run",
+  "prior_events": 4668
+ },
+ "forecasts": [
+  {
+   "article": "New_Year's_Day",
+   "method": "prior",
+   "forecast": 123889,
+   "guarded": true,
+   "naive": 248016,
+   "lo": 89342.17209644215,
+   "hi": 171748.71235609258
+  },
+  {
+   "article": "Mary_Bell",
+   "method": "prior",
+   "forecast": 98261,
+   "guarded": true,
+   "naive": 239758,
+   "lo": 67184.93406593407,
+   "hi": 140283.93617021278
+  },
+  {
+   "article": "King_(2026_film)",
+   "method": "formula",
+   "forecast": 156589,
+   "guarded": true,
+   "naive": 196178,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Werwulf",
+   "method": "formula",
+   "forecast": 179499,
+   "guarded": true,
+   "naive": 183810,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Journey_(band)",
+   "method": "prior",
+   "forecast": 75159,
+   "guarded": true,
+   "naive": 147476,
+   "lo": 38816.27179600886,
+   "hi": 174206.75903331285
+  },
+  {
+   "article": "Harry_Potter_(TV_series)",
+   "method": "formula",
+   "forecast": 114269,
+   "guarded": true,
+   "naive": 145876,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Steve_Perry",
+   "method": "prior",
+   "forecast": 71640,
+   "guarded": true,
+   "naive": 140570,
+   "lo": 36998.58503325942,
+   "hi": 166049.0121600314
+  },
+  {
+   "article": "Andy_Cohen",
+   "method": "prior",
+   "forecast": 93742,
+   "guarded": true,
+   "naive": 139180,
+   "lo": 72761.00244356797,
+   "hi": 121782.5
+  },
+  {
+   "article": "Bear_Bachmeier",
+   "method": "prior",
+   "forecast": 65291,
+   "guarded": true,
+   "naive": 128113,
+   "lo": 33719.85291574279,
+   "hi": 151334.1189077193
+  },
+  {
+   "article": "Arnel_Pineda",
+   "method": "prior",
+   "forecast": 65023,
+   "guarded": true,
+   "naive": 127587,
+   "lo": 33581.40761640798,
+   "hi": 150712.77878965586
+  },
+  {
+   "article": "Anderson_Cooper",
+   "method": "prior",
+   "forecast": 84680,
+   "guarded": true,
+   "naive": 125726,
+   "lo": 65727.47372625396,
+   "hi": 110010.25
+  },
+  {
+   "article": "Auld_Lang_Syne",
+   "method": "prior",
+   "forecast": 56447,
+   "guarded": true,
+   "naive": 113003,
+   "lo": 40706.78292293341,
+   "hi": 78253.49873546678
+  },
+  {
+   "article": "Dune:_Part_Three",
+   "method": "formula",
+   "forecast": 116887,
+   "guarded": true,
+   "naive": 109711,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Chaka_Khan",
+   "method": "prior",
+   "forecast": 53394,
+   "guarded": true,
+   "naive": 104769,
+   "lo": 27575.61894678492,
+   "hi": 123758.90271746695
+  },
+  {
+   "article": "Raye",
+   "method": "prior",
+   "forecast": 48821,
+   "guarded": true,
+   "naive": 100449,
+   "lo": 27115.819093225393,
+   "hi": 108535.4374338433
+  },
+  {
+   "article": "National_Payments_Corporation_of_India",
+   "method": "formula",
+   "forecast": 187553,
+   "guarded": false,
+   "naive": 99529,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "The_Further_Mis-Adventures_of_Cliff_Booth",
+   "method": "formula",
+   "forecast": 66177,
+   "guarded": true,
+   "naive": 94202,
+   "lo": null,
+   "hi": null
+  },
+  {
+   "article": "Sharleen_Spiteri",
+   "method": "prior",
+   "forecast": 38573,
+   "guarded": true,
+   "naive": 94118,
+   "lo": 26373.725274725275,
+   "hi": 55069.04255319149
+  },
+  {
+   "article": "Tugan_Sokhiev",
+   "method": "prior",
+   "forecast": 46032,
+   "guarded": true,
+   "naive": 90323,
+   "lo": 23773.37409090909,
+   "hi": 106694.49331529142
+  },
+  {
+   "article": "Paul_Heaton",
+   "method": "prior",
+   "forecast": 33619,
+   "guarded": true,
+   "naive": 82031,
+   "lo": 22986.70879120879,
+   "hi": 47996.86170212766
+  },
+  {
+   "article": "Marcus_Freeman",
+   "method": "prior",
+   "forecast": 38426,
+   "guarded": true,
+   "naive": 75399,
+   "lo": 19845.317727272726,
+   "hi": 89065.4440339632
+  },
+  {
+   "article": "Jumanji:_Open_World",
+   "method": "formula",
+   "forecast": 70147,
+   "guarded": true,
+   "naive": 74833,
+   "lo": null,
+   "hi": null
+  }
+ ]
+}
